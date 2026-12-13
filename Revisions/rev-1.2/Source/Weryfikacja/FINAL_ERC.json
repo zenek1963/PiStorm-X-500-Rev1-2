@@ -1,0 +1,14 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-01T01:32:52+0100",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/eb8d02e9-145c-465d-b6a8-bae84d47a94b",
+            "violations": []
+        }
+    ],
+    "source": "PistormX500.kicad_sch"
+}

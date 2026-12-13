@@ -1,0 +1,54 @@
+{
+  "pcb_sha256": "ed8e434c1003df6eab137f5cdb50d07e1bdd3429755a6b59c7cdf2395c182de2",
+  "copper_layers": 4,
+  "gates": {
+    "native_DRC": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "ERC": 0,
+    "geometry_104_pins": "PASS"
+  },
+  "cam": {
+    "gerber_files": {
+      "PistormX500-B_Cu.gbr": "f0391489276d056abae99470f0bc7b4414c4ac6a065637bed9d70b404d756c69",
+      "PistormX500-B_Mask.gbr": "9708b8ed2070818f367ccc60e0e52d8462b6a79a0697555037cb609fcbc97083",
+      "PistormX500-B_Silkscreen.gbr": "a21464ca1548342b19203dcacf09a4a1a1d2d07c4535274ba0b5dbd9c8b937c4",
+      "PistormX500-Edge_Cuts.gbr": "c1517c45d30392c9ecb43f5a7282faad3461dcc3c61f14d583058470254d89e4",
+      "PistormX500-F_Cu.gbr": "d70581dc36a0e516789b62ed1dd0a1d2e4a45bf8f7cc7554359a0628ef99bd33",
+      "PistormX500-F_Mask.gbr": "104656d664db1cbc7bd45889a5e396470fdf17edd26dc02d1a5e91d0b395a7f3",
+      "PistormX500-F_Silkscreen.gbr": "f79df5d843639b54cd89922a86260a29eb73ab111bd15e3c9677fdbda317e12e",
+      "PistormX500-In1_Cu.gbr": "ffce8160ff92ff390113eb48fa151bfac76aaac169f5eff99b8e1537b5014eb2",
+      "PistormX500-In2_Cu.gbr": "7490a0512cba593e1af083b5b0f29c0839b1e61092859106653026dd96c2cb10",
+      "PistormX500-NPTH.drl": "68d335613aab42abec554fe400c8efdee82f9cdaf504da06f86c7323748c7df3",
+      "PistormX500-PTH.drl": "e34940ed362052f3c6c73ea9d3ce3d1f530ccb25afd856b7a5cf1871f3239ff2"
+    },
+    "gerber_zip": "JLCPCB/PCB/PISTORM_X_500_REV1_2_Gerber.zip"
+  },
+  "assembly": {
+    "SMT_positions_verified_unchanged": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "R1",
+      "R2",
+      "U1",
+      "U2",
+      "U4"
+    ],
+    "native_serialization_position_tolerance_mm": 0.0001,
+    "max_position_delta_from_previous_CPL_mm": 3.600000000858472e-05,
+    "THT_GPIO_mount": "underside male 2x20, no mirrored numbering"
+  },
+  "ibom": {
+    "path": "iBOM/PISTORM_X_500_REV1_2_iBOM.html",
+    "all_footprints_present": true,
+    "generator_sha256": "08933106f0f9c459f2f67d03e4f96beddc02ed560e0f95b45cba2b115abfea21"
+  }
+}

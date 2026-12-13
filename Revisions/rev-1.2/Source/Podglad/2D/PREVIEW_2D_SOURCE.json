@@ -1,0 +1,37 @@
+{
+  "pcb_sha256": "ed8e434c1003df6eab137f5cdb50d07e1bdd3429755a6b59c7cdf2395c182de2",
+  "native_layer_export": [
+    "kicad-cli",
+    "pcb",
+    "export",
+    "svg",
+    "--mode-multi",
+    "--layers",
+    "F.Silkscreen,B.Silkscreen,F.Mask,B.Mask,F.Fab,B.Fab,Edge.Cuts",
+    "--page-size-mode",
+    "1",
+    "--exclude-drawing-sheet",
+    "--output",
+    "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/Podglad/2D/native_layers",
+    "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/PistormX500.kicad_pcb"
+  ],
+  "source_unmodified": true,
+  "exact_outline": [
+    [
+      235.585,
+      126.365
+    ],
+    [
+      153.035,
+      126.365
+    ],
+    [
+      153.035,
+      92.075
+    ],
+    [
+      235.585,
+      92.075
+    ]
+  ]
+}

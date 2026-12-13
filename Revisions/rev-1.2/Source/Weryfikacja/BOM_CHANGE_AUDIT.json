@@ -1,0 +1,276 @@
+{
+  "changes": [
+    {
+      "sheet": "Zamówienie",
+      "address": "A2",
+      "before": "PiStormX500 BETA REV.1.1 — BOM (AMS1117)",
+      "after": "PiStormX500 BETA REV.1.2 — BOM (AMS1117)"
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "A7",
+      "before": "J1: 64 styki precyzyjne. Przed zakupem sprawdź wysokość CPU i połączenie z podstawką A500.",
+      "after": "J1: 64 styki precyzyjne. J2: szpilki GPIO od spodu, do gniazda adaptera."
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "A9",
+      "before": "Stan doboru: 25.11.2026. Bez zapasu. J3/J4 domyślnie 0 szt. Uwagi w zakładce „Dobór części”.",
+      "after": "Rewizja BOM: 30.11.2026. Układ złączy ALFA/B. J3/J4 domyślnie 0 szt. Uwagi w „Dobór części”."
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "B19",
+      "before": "Gniazdo żeńskie 2×20\nGPIO Raspberry Pi",
+      "after": "Listwa męska 2×20\nGPIO od spodu PCB"
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "C19",
+      "before": "raster 2,54 mm, THT\nproste, 40 pinów",
+      "after": "raster 2,54 mm, THT\n40 pinów, montaż od spodu"
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "B22",
+      "before": "PCB PiStormX500\nBETA REV.1.1 — AMS1117",
+      "after": "PCB PiStormX500\nBETA REV.1.2 — AMS1117"
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "C22",
+      "before": "2 warstwy, FR4 1,6 mm\n82,550 × 34,290 mm",
+      "after": "4 warstwy, FR4 1,6 mm\n82,550 × 34,290 mm"
+    },
+    {
+      "sheet": "Zamówienie",
+      "address": "A30",
+      "before": "Oryginalny DIP68000 wykorzystaj ponownie. Raspberry Pi, microSD i mocowania dobierz osobno.",
+      "after": "Raspberry Pi, microSD i mocowania dobierz do użytego adaptera. Poza BOM PCB."
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "A4",
+      "before": "Wariant A500 Beta DIP64 REV.1.1 z AMS1117. Ilości pochodzą z jego PCB i schematu.",
+      "after": "Wariant REV.1.2 z AMS1117. Złącza DIP64 i GPIO w układzie X500 ALFA / PiStorm B."
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "C15",
+      "before": "64 osobne styki albo 2 otwarte listwy 1×32 na PCB. Gniazda dla DIP68000 od góry, trzpienie do podstawki A500 od dołu. Poprawiony model J1 wymaga szerokości rzędu/styku ≤2,54 mm. Sprawdź dopasowanie tulejek do otworów Ø1,4 mm, zagłębienie i wysokość nad U4/C7. Zachowaj wszystkie 64 pozycje. Podstawka DIP64 z pełnym dnem nie jest potwierdzonym zamiennikiem.",
+      "after": "64 osobne styki albo 2 otwarte listwy 1×32. Trzpienie od spodu do gniazda DIP64 adaptera. Sprawdź tulejki do otworów Ø1,4 mm i wysokość nad U4/C7. Wysokość zgraj z J2, aby oba złącza dały się wsunąć jednocześnie. Zachowaj wszystkie 64 pozycje. Pełna podstawka z zamkniętym dnem nie jest potwierdzonym zamiennikiem."
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "B16",
+      "before": "Gniazdo żeńskie 2x20, 2.54 mm, THT, proste",
+      "after": "Listwa męska 2×20, 2,54 mm, THT; szpilki od spodu"
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "C16",
+      "before": "Na F.Cu; 40 otworów Ø1 mm, odstęp rzędów 2,54 mm, rozstaw pierwszego i ostatniego pinu 48,26 mm. Wysokość dobierz do Pi, ROM i obudowy A500. Piny 1/17 (3,3 V Pi) są niepodłączone; w tym wariancie nie ma zwory JP1.",
+      "after": "Szpilki GPIO lutowane od spodu PCB, do gniazda adaptera. Układ i numeracja padów jak ALFA/B: 40 otworów Ø1 mm, odstęp rzędów 2,54 mm, długość między skrajnymi pinami 48,26 mm. Wysokość i długość styków dobierz razem z J1. MPN nie został narzucony. Piny 1/17 (3,3 V Pi) pozostają NC."
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "B19",
+      "before": "PiStormX500 BETA REV.1.1, AMS1117",
+      "after": "PiStormX500 BETA REV.1.2, AMS1117"
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "C19",
+      "before": "Zamawiaj Gerbery z bieżącej paczki PiStormX500 BETA REV.1.1 AMS1117. Wymiary po osi obrysu: 82,550 × 34,290 mm. J1 ma pady 2,4 × 1,6 mm i otwory Ø1,4 mm: pierścień PTH w wąskiej osi wynosi 0,10 mm. Przed płatnością wykonawca musi potwierdzić tę technologię i gotowy otwór Ø1,4 mm (ewentualnie ofertę zaawansowaną). Dobierz styki do gotowych otworów. Minimalna liczba produkowanych PCB zależy od wykonawcy.",
+      "after": "Zamawiaj Gerbery z bieżącej paczki PiStormX500 BETA REV.1.2 AMS1117. Wymiary po osi obrysu: 82,550 × 34,290 mm. J1 ma pady 2,4 × 1,6 mm i otwory Ø1,4 mm: pierścień PTH w wąskiej osi wynosi 0,10 mm. Przed płatnością wykonawca musi potwierdzić tę technologię i gotowy otwór Ø1,4 mm (ewentualnie ofertę zaawansowaną). Dobierz styki do gotowych otworów. Minimalna liczba produkowanych PCB zależy od wykonawcy."
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "E19",
+      "before": "PiStormX500 BETA REV.1.1 AMS1117; finalny projekt KiCad, raport DRC i kontrola CAM",
+      "after": "PiStormX500 BETA REV.1.2 AMS1117; finalny projekt KiCad, raport DRC i kontrola CAM"
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "A21",
+      "before": "CPU A500",
+      "after": "CPU / adapter"
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "B21",
+      "before": "Oryginalny DIP68000\nPrzenieść, nie kupować drugiego",
+      "after": "68000 — poza BOM\nKonfiguracja według adaptera"
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "C21",
+      "before": "Wersja Beta A500 obejmuje modyfikacje 68k: oryginalny CPU można osadzić nad płytką w stykach J1. Sprawdź wysokość CPU nad U4/C7 i złączem J3 oraz osadzenie w podstawce płyty głównej. Nie pomijaj pinów według instrukcji starej wersji Alpha. BOM nie obejmuje zakupu nowego procesora.",
+      "after": "Przy montażu w Adapterze 2000 R03 obowiązuje jego konfiguracja: 68000 na płycie głównej wyjęty. Dodatkowy 68000 na module nie wchodzi do tego BOM. Styki J1 zachowują 64 pozycje i geometrię ALFA/B. Dla innego zastosowania sprawdź konfigurację CPU i właściwy program CPLD."
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "E21",
+      "before": "Beta/README.md, sekcja PiStorm'X 500; PistormX-68k/README.md",
+      "after": "Dokumentacja montażu Adaptera 2000 R03; Beta/README.md"
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "C23",
+      "before": "B.Cu: U1, U2, C1, C2, C5, R1, R2 i JP2. F.Cu: U4, C3, C4, C6–C10 i złącza. Przed lutowaniem sprawdź stronę PCB w finalnym projekcie REV.1.1. C2 jest spolaryzowany, a szeroki tab U2 ma potencjał +3,3 V.",
+      "after": "SMD na B.Cu: U1, U2, C1, C2, C5, R1, R2; także JP2. SMD na F.Cu: U4, C3, C4, C6–C10. J2 montować szpilkami od spodu. Sprawdź widoki REV.1.2 przed lutowaniem. C2 jest spolaryzowany, a szeroki tab U2 ma potencjał +3,3 V."
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "A24",
+      "before": "FID1, FID2",
+      "after": "Opisówka"
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "B24",
+      "before": "Grafika i oznaczenie licencji\nZamówić 0 szt.",
+      "after": "Logo Retrozen i podziękowania\nZamówić 0 szt."
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "C24",
+      "before": "Logo i grafika licencji są częścią nadruku PCB, nie kupowanymi elementami elektronicznymi.",
+      "after": "Logo Retrozen, nazwa, rewizja, strona WWW i podziękowania są nadrukiem PCB. Nie są kupowanymi elementami elektronicznymi."
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "C26",
+      "before": "Moduł Pi musi pasować do wybranego oprogramowania i mieć zgodne GPIO 40 pinów. W Beta A500 Pi przesunięto nad ROM, dalej od CPU. Model Pi, pojemność microSD, wysokość gniazda i prześwit obudowy pozostają do dopasowania. Nie są wliczone do zakupów elementów PCB.",
+      "after": "Pi 4B i microSD są wyposażeniem Adaptera 2000, poza BOM tego modułu X500. Pi łączy się z tylnym gniazdem GPIO adaptera. Nowy układ DIP64/GPIO pozwala wpiąć X500 w miejsce modułu ALFA/B. Dystanse i wysokości złączy dobierz według dokumentacji montażu adaptera."
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "E26",
+      "before": "Beta/README.md, sekcja PiStorm'X 500; symbol J2 Raspberry_Pi_2_3",
+      "after": "Wymagania montażu Adaptera 2000 R03; PistormX500.kicad_pcb: J2"
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "B28",
+      "before": "Prototyp A500 Beta\nProgram i uruchomienie osobno",
+      "after": "PISTORM X500 REV.1.2\nProgram i uruchomienie osobno"
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "C28",
+      "before": "Autor oznaczył projekty Beta jako nieukończone i nietestowane. DRC sprawdza reguły PCB, nie działanie elektroniki. U1 wymaga programu skompilowanego dla pinów PiStormX500. BOM ani paczka Gerber nie stanowią sprawdzonego wsadu do CPLD.",
+      "after": "U1 wymaga wsadu dla elektroniki PiStormX500 Beta. W oryginalnym UCF występuje rozbieżność A13/A14 względem PCB; wymaga rozstrzygnięcia przed kompilacją. DRC nie jest testem działania. Paczka PCB nie zawiera nowego, sprawdzonego pliku JED."
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "A30",
+      "before": "Baza: PiStormX500 BETA REV.1.0, wariant Beta/PistormX 500 DIP; aktualizacja zasilania do REV.1.1 AMS1117.",
+      "after": "Baza: X500 REV.1.1 AMS1117. REV.1.2 dopasowuje położenie złączy do X500 ALFA / PiStorm B."
+    },
+    {
+      "sheet": "Dobór części",
+      "address": "A31",
+      "before": "24 footprinty PCB. Jeden LDO, 10 kondensatorów, 2 rezystory; J1 liczony jako 64 osobne styki.",
+      "after": "Jeden LDO, 10 kondensatorów, 2 rezystory. J1 liczony jako 64 osobne styki, J2 jako 1 listwa 2×20."
+    }
+  ],
+  "tests": [
+    {
+      "pcbCount": 1,
+      "extraU2": 0,
+      "actual": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        8,
+        2,
+        64,
+        1,
+        0,
+        0,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "pcbCount": 5,
+      "extraU2": 0,
+      "actual": [
+        5,
+        5,
+        0,
+        5,
+        5,
+        40,
+        10,
+        320,
+        5,
+        0,
+        0,
+        5
+      ],
+      "pass": true
+    },
+    {
+      "pcbCount": 0,
+      "extraU2": 0,
+      "actual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "pcbCount": null,
+      "extraU2": 0,
+      "actual": [
+        "Podaj liczbę",
+        "Podaj liczbę",
+        "Podaj liczbę",
+        "Podaj liczbę",
+        "Podaj liczbę",
+        "Podaj liczbę",
+        "Podaj liczbę",
+        "Podaj liczbę",
+        "Podaj liczbę",
+        "Podaj liczbę",
+        "Podaj liczbę",
+        "Podaj liczbę"
+      ],
+      "pass": true
+    },
+    {
+      "pcbCount": 5,
+      "extraU2": 3,
+      "actual": [
+        5,
+        5,
+        3,
+        5,
+        5,
+        40,
+        10,
+        320,
+        5,
+        0,
+        0,
+        5
+      ],
+      "pass": true
+    }
+  ],
+  "formulaTextPreserved": true
+}

@@ -1,0 +1,21 @@
+{
+  "symbol_libraries": {
+    "CPLD_Xilinx": 1,
+    "CPU_NXP_68000": 1,
+    "Connector": 1,
+    "Connector_Generic": 2,
+    "Device": 3,
+    "Jumper": 1,
+    "Mechanical": 2,
+    "Regulator_Linear": 1,
+    "Sassa": 1,
+    "power": 4
+  },
+  "removed_non_electrical_graphics": [
+    "FID1",
+    "FID2"
+  ],
+  "schema_before_sha256": "0a745109fd3b4bd51e3a45ddb3263ad1a11fb36c60cba9bef39b2fbba3fdc3b7",
+  "schema_after_sha256": "f4bf64ff49b4d66f6b21afa97f20bb96633f1a9075099172c30d204cc4af7167",
+  "pin_and_net_changes": false
+}

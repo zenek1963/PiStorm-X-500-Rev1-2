@@ -1,0 +1,23 @@
+{
+  "baseline_pin_count": 288,
+  "corrected_pin_count": 288,
+  "connection_groups_identical": true,
+  "renamed_pin_nets": [
+    {
+      "pin": "J1.22",
+      "before": "/_BERR",
+      "after": "unconnected-(J1-BERR-Pad22)"
+    }
+  ],
+  "components_removed": [
+    "FID1",
+    "FID2"
+  ],
+  "components_added": [],
+  "changed_component_definitions": [
+    "J2"
+  ],
+  "expected_component_metadata_changes": {
+    "J2": "Footprint ID now PiStormX500_Local:J2_GPIO_2x20_P2.54mm_ALFA_Pins_Underside; pin geometry/net mapping unchanged"
+  }
+}

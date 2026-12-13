@@ -1,0 +1,22 @@
+PISTORM X 500 REV.1.2 — 4 warstwy — 82,55×34,29mm — 1,60mm
+
+Do zamówienia PCB: PCB/PISTORM_X_500_REV1_2_Gerber.zip.
+Zip zawiera wszystkie 4 warstwy miedzi, obie maski, oba nadruki, obrys
+oraz oddzielne PTH i NPTH. To aktualny komplet po przeniesieniu GPIO.
+Szablon lutowniczy: PISTORM_X_500_REV1_2_Stencil.zip.
+Montaż SMT: PCBA/BOM_JLCPCB_SMT.csv i PCBA/CPL_JLCPCB_SMT.csv.
+J1/J2/J3/J4 oraz elementy mechaniczne montuje się zgodnie z instrukcją THT.
+
+J1 ma aktualne pady2,4×1,7mm i niezmienione otwory1,4mm,
+czyli nominalny minimalny pierścień0,15mm. To korekta względem REV.1.1,
+w której minimum wynosiło0,10mm. Osie i numeracja złączy pozostały zgodne
+z ALFA/B. Dla tej wielowarstwowej PCB stosuj miedź zewnętrzną1oz.
+Sprawdzono minimum pierścienia THT0,15mm według oficjalnej tabeli JLCPCB.
+Przelotki0,6/0,4mm mają różnicę średnic0,20mm, większą od minimum
+podanego osobno przez JLCPCB dla przelotek (0,10mm).
+Źródło: https://jlcpcb.com/capabilities/pcb-capabilities/
+Pliki są zweryfikowanym eksportem CAD; końcowy przegląd produkcyjny
+wykonuje producent. Nie sprawdzano aktualnych cen ani magazynów JLCPCB;
+BOM nie jest zatwierdzonym zamówieniem montażu.
+Poprzednie źródła CPLD wymagają wskazanej w MASTER korekty A13/A14
+przed przygotowaniem nowego wsadu. PCB nie było fizycznie uruchomione.

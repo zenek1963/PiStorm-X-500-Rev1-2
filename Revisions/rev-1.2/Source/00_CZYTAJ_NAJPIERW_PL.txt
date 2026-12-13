@@ -1,0 +1,80 @@
+PISTORM X 500 — REV. 1.2 — GEOMETRIA ALFA / PiStorm B
+
+WYNIK
+Najnowsza elektronika X500 z pamięcią SRAM i AMS1117-3.3, z położeniem
+DIP64 oraz GPIO dopasowanym do starszej ALFA / posiadanego PiStorm B.
+104/104 pozycje numerowanych pinów zgodne z ALFA i gniazdami zaakceptowanego
+Adapter2000 R03. Maksymalna różnica współrzędnych: 0,000 mm.
+Ta zgodność dotyczy geometrii i numerowanych złączy; zachowano obwód BETA.
+
+ZMIANY MECHANICZNE
+J1 DIP64 pozostaje w miejscu; raster 2,54 mm, rozstaw rzędów 22,86 mm.
+J2 GPIO przeniesione o 35,56 mm na przeciwną stronę DIP64, bez obrotu,
+odbicia ani zamiany numerów pinów. H1/H2 przesunięte wraz z GPIO;
+ich rozstaw pozostaje dokładnie 58,000 mm. OVR/J4 przeniesione w lewą
+górną część płytki. Obrys ALFA: 82,55 × 34,29 mm. Grubość: 1,60 mm.
+Pozycje i strony wszystkich elementów SMT zachowane.
+Pola miedzi J1 poszerzono z 2,4×1,6 do 2,4×1,7 mm: pierścień minimum
+0,15 mm przy zachowanych otworach 1,4 mm i wszystkich osiach pinów.
+Związane z tym lokalne szyjki ścieżek zachowują bazowe reguły DRC.
+
+MONTAŻ W ADAPTERZE
+J1: styki precyzyjne, dwa otwarte rzędy 1×32 — nie pełna zamknięta
+podstawka zasłaniająca elementy. J2: męskie szpilki 2×20, 2,54 mm,
+lutowane od spodu. Nie odwracaj numeracji GPIO ani footprintu na PCB.
+Wysokości styków CPU i GPIO muszą zapewnić wspólne osadzenie modułu
+w gniazdach adaptera. Wymiary modeli 3D złączy są poglądowe; kontrola XY
+nie zastępuje sprawdzenia konkretnego zestawu styków i luzu nad CPLD.
+Adapter2000 R03 pozostaje bez zmian. Nowa PCB mieści się w jego obrysie;
+minimalna odległość obrysów wynosi 5,385 mm.
+
+WARSTWY — 4 WARSTWY MIEDZI
+F.Cu — sygnały i zasilanie
+In1.Cu — główna płaszczyzna GND oraz lokalne ścieżki sygnałowe i zasilania
+In2.Cu — sygnały i zasilanie
+B.Cu — sygnały i zasilanie
+
+Reguły szerokości/odstępów pozostają takie jak w bazie. Wszystkie przelotki
+są przelotowe; brak ukrytych i ślepych. 204 przelotek; 4125 segmentów.
+Wiercenia eksportowane oddzielnie: 315 PTH i 2 NPTH.
+
+WERYFIKACJA
+Końcowa natywna kontrola KiCad: 0 naruszeń DRC, 0 niepołączonych połączeń,
+0 różnic schemat–PCB, 0 błędów i ostrzeżeń ERC. Raporty dotyczą tej wersji.
+Wszystkie grupy elektrycznych połączeń zachowane względem REV.1.1.
+Usunięto ze schematu wyłącznie stare, nieelektryczne symbole grafik FID1/FID2.
+Nieaktywne BERR/J1.22 otrzymało jawny znacznik NC zamiast wiszącej etykiety;
+zmieniła się nazwa tej jednopinowej sieci, bez dodania/usunięcia połączenia.
+Biblioteki symboli, footprintów i modeli są lokalne i dołączone.
+Native CAM: liczby otworów PTH/NPTH porównane z końcowym PCB.
+To weryfikacja projektu, nie fizyczny test uruchomienia i stabilności sprzętu.
+
+ZASILANIE I WSAD
+U2: AMS1117-3.3, SOT-223; 1=GND, 2 oraz tab=+3.3V, 3=+5V. Brak U3.
+C2: 22 µF/10 V, tantal MnO2; pin1 dodatni. Obsada poprzedniej wersji zachowana.
+GPIO1 i GPIO17 nadal NC; nie połączono 3,3 V Raspberry Pi z lokalnym 3,3 V.
+Pozostałe linie CPU i JP2 zachowują funkcję ostatniej wersji BETA.
+
+Nie przygotowano ani nie wgrano nowego JED. Źródła CPLD są bajtowo identyczne
+z poprzednim kompletem. W oryginalnym UCF nadal występuje rozbieżność:
+A13→P12, A14→P13, podczas gdy PCB ma U1.12=A14, U1.13=A13.
+Przed kompilacją wsadu trzeba uzgodnić to przypisanie. Mechaniczne pasowanie
+do adaptera ALFA/B nie oznacza zamienności wsadów ALFA i BETA z SRAM.
+
+ZAWARTOŚĆ
+KiCad/ — jedyny aktualny projekt produkcyjny i komplet lokalnych bibliotek.
+JLCPCB/PCB/ — ZIP Gerber przeznaczony do importu przy zamówieniu PCB.
+Gerber/ — te same bieżące warstwy i wiercenia, rozpakowane.
+JLCPCB/PCBA/ — aktualny BOM i CPL SMT; instrukcja ręcznego montażu THT.
+BOM/ — edytowalny XLSX oraz CSV, w tym opis GPIO od spodu.
+iBOM/ — interaktywny wykaz elementów z końcowej PCB.
+Podglad/2D/ — prawdziwa opisówka obu stron; Podglad/3D/ — modele z częściami.
+Mechanika/ — porównanie ALFA/REV1.1/REV1.2 i dopasowanie do adaptera.
+Schemat/ — aktualny schemat PDF; Weryfikacja/ — raporty i identyfikacja źródeł.
+Historia/ — pełny poprzedni komplet REV.1.1, tylko archiwum.
+
+Nie wysyłaj całego MASTER do fabryki jako Gerber. Użyj wskazanego ZIP PCB.
+Kolory czarnej maski/ENIG w podglądzie są prezentacyjne. Parametry zamówienia
+i dostępność części dobiera się w systemie producenta.
+
+PCB SHA256: ed8e434c1003df6eab137f5cdb50d07e1bdd3429755a6b59c7cdf2395c182de2

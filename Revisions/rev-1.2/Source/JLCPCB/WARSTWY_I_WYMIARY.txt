@@ -1,0 +1,14 @@
+PISTORM X 500 REV.1.2
+4 warstwy Cu; FR4; grubość1,60mm; 82,55×34,29mm
+
+F.Cu — sygnały i zasilanie
+In1.Cu — główna płaszczyzna GND oraz lokalne ścieżki sygnałowe i zasilania
+In2.Cu — sygnały i zasilanie
+B.Cu — sygnały i zasilanie
+
+F.Mask/B.Mask — maska
+F.Silkscreen/B.Silkscreen — nadruk
+Edge.Cuts — obrys
+PTH/NPTH — wiercenia metalizowane/niemetalizowane
+
+PCB SHA256: ed8e434c1003df6eab137f5cdb50d07e1bdd3429755a6b59c7cdf2395c182de2

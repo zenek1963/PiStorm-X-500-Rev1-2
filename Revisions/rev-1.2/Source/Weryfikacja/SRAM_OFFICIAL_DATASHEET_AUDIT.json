@@ -1,0 +1,432 @@
+{
+  "part": "CY62177ESL-55ZXI",
+  "source_url": "https://www.infineon.com/assets/row/public/documents/non-assigned/49/infineon-cy62177esl-55zxi-datasheet-en.pdf",
+  "document": "001-64709 Rev. *F, 13 November 2018",
+  "document_pages": {
+    "pinout_and_BYTE_mode": 3,
+    "VCC_operating_range": 4,
+    "exact_ordering_code": 12,
+    "package_drawing": 13
+  },
+  "download_sha256": "5d43d549dad4d791c2bc1e2598a318b9f88d4c9a4199f9d4f1e0478d7b884e0c",
+  "VCC_operating_ranges_V": [
+    [
+      2.2,
+      3.6
+    ],
+    [
+      4.5,
+      5.5
+    ]
+  ],
+  "nominal_5V_is_supported": true,
+  "VCC_pin37_net": "+5V",
+  "BYTE_pin47_net": "+5V",
+  "VSS_pin27_net": "GND",
+  "VSS_pin46_net": "GND",
+  "configured_mode": "2M x 16; BYTE tied to VCC",
+  "physical_package": "48-pin TSOP-I, body 18.4 x 12 mm, 0.5 mm lead pitch",
+  "board_footprint": "PiStormX500_Local:U4_TSOP-I-48_18.4x12mm_P0.5mm",
+  "pinout_48_pins": [
+    {
+      "pin": 1,
+      "datasheet_function": "A15",
+      "schematic_pin_function": "A15",
+      "PCB_net": "/A3",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 2,
+      "datasheet_function": "A14",
+      "schematic_pin_function": "A14",
+      "PCB_net": "/A4",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 3,
+      "datasheet_function": "A13",
+      "schematic_pin_function": "A13",
+      "PCB_net": "/A5",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 4,
+      "datasheet_function": "A12",
+      "schematic_pin_function": "A12",
+      "PCB_net": "/A6",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 5,
+      "datasheet_function": "A11",
+      "schematic_pin_function": "A11",
+      "PCB_net": "/A7",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 6,
+      "datasheet_function": "A10",
+      "schematic_pin_function": "A10",
+      "PCB_net": "/A8",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 7,
+      "datasheet_function": "A9",
+      "schematic_pin_function": "A9",
+      "PCB_net": "/A9",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 8,
+      "datasheet_function": "A8",
+      "schematic_pin_function": "A8",
+      "PCB_net": "/A10",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 9,
+      "datasheet_function": "A19",
+      "schematic_pin_function": "A19",
+      "PCB_net": "/A11",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 10,
+      "datasheet_function": "A20",
+      "schematic_pin_function": "A20",
+      "PCB_net": "/A21",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 11,
+      "datasheet_function": "WE#",
+      "schematic_pin_function": "WE#",
+      "PCB_net": "/RW",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 12,
+      "datasheet_function": "CE2",
+      "schematic_pin_function": "CE2",
+      "PCB_net": "/RAMCE",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 13,
+      "datasheet_function": "NC",
+      "schematic_pin_function": "NC",
+      "PCB_net": "unconnected-(U4-NC-Pad13)",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 14,
+      "datasheet_function": "BHE#",
+      "schematic_pin_function": "BHE#",
+      "PCB_net": "/_LDS",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 15,
+      "datasheet_function": "BLE#",
+      "schematic_pin_function": "BLE#",
+      "PCB_net": "/_UDS",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 16,
+      "datasheet_function": "A18",
+      "schematic_pin_function": "A18",
+      "PCB_net": "/A12",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 17,
+      "datasheet_function": "A17",
+      "schematic_pin_function": "A17",
+      "PCB_net": "/A13",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 18,
+      "datasheet_function": "A7",
+      "schematic_pin_function": "A7",
+      "PCB_net": "/A14",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 19,
+      "datasheet_function": "A6",
+      "schematic_pin_function": "A6",
+      "PCB_net": "/A15",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 20,
+      "datasheet_function": "A5",
+      "schematic_pin_function": "A5",
+      "PCB_net": "/A16",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 21,
+      "datasheet_function": "A4",
+      "schematic_pin_function": "A4",
+      "PCB_net": "/A17",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 22,
+      "datasheet_function": "A3",
+      "schematic_pin_function": "A3",
+      "PCB_net": "/A18",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 23,
+      "datasheet_function": "A2",
+      "schematic_pin_function": "A2",
+      "PCB_net": "/A19",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 24,
+      "datasheet_function": "A1",
+      "schematic_pin_function": "A1",
+      "PCB_net": "/A20",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 25,
+      "datasheet_function": "A0",
+      "schematic_pin_function": "A0",
+      "PCB_net": "/A1",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 26,
+      "datasheet_function": "CE1#",
+      "schematic_pin_function": "CE1#",
+      "PCB_net": "GND",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 27,
+      "datasheet_function": "VSS",
+      "schematic_pin_function": "VSS",
+      "PCB_net": "GND",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 28,
+      "datasheet_function": "OE#",
+      "schematic_pin_function": "OE#",
+      "PCB_net": "GND",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 29,
+      "datasheet_function": "DQ0",
+      "schematic_pin_function": "DQ0",
+      "PCB_net": "/D8",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 30,
+      "datasheet_function": "DQ8",
+      "schematic_pin_function": "DQ8",
+      "PCB_net": "/D7",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 31,
+      "datasheet_function": "DQ1",
+      "schematic_pin_function": "DQ1",
+      "PCB_net": "/D9",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 32,
+      "datasheet_function": "DQ9",
+      "schematic_pin_function": "DQ9",
+      "PCB_net": "/D6",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 33,
+      "datasheet_function": "DQ2",
+      "schematic_pin_function": "DQ2",
+      "PCB_net": "/D10",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 34,
+      "datasheet_function": "DQ10",
+      "schematic_pin_function": "DQ10",
+      "PCB_net": "/D5",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 35,
+      "datasheet_function": "DQ3",
+      "schematic_pin_function": "DQ3",
+      "PCB_net": "/D11",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 36,
+      "datasheet_function": "DQ11",
+      "schematic_pin_function": "DQ11",
+      "PCB_net": "/D4",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 37,
+      "datasheet_function": "VCC",
+      "schematic_pin_function": "VCC",
+      "PCB_net": "+5V",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 38,
+      "datasheet_function": "DQ4",
+      "schematic_pin_function": "DQ4",
+      "PCB_net": "/D12",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 39,
+      "datasheet_function": "DQ12",
+      "schematic_pin_function": "DQ12",
+      "PCB_net": "/D3",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 40,
+      "datasheet_function": "DQ5",
+      "schematic_pin_function": "DQ5",
+      "PCB_net": "/D13",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 41,
+      "datasheet_function": "DQ13",
+      "schematic_pin_function": "DQ13",
+      "PCB_net": "/D2",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 42,
+      "datasheet_function": "DQ6",
+      "schematic_pin_function": "DQ6",
+      "PCB_net": "/D14",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 43,
+      "datasheet_function": "DQ14",
+      "schematic_pin_function": "DQ14",
+      "PCB_net": "/D1",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 44,
+      "datasheet_function": "DQ7",
+      "schematic_pin_function": "DQ7",
+      "PCB_net": "/D15",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 45,
+      "datasheet_function": "DQ15/A21",
+      "schematic_pin_function": "DQ15/A20",
+      "PCB_net": "/D0",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": false
+    },
+    {
+      "pin": 46,
+      "datasheet_function": "VSS",
+      "schematic_pin_function": "VSS",
+      "PCB_net": "GND",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 47,
+      "datasheet_function": "BYTE#",
+      "schematic_pin_function": "BYTE#",
+      "PCB_net": "+5V",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    },
+    {
+      "pin": 48,
+      "datasheet_function": "A16",
+      "schematic_pin_function": "A16",
+      "PCB_net": "/A2",
+      "function_matches_in_configured_16_bit_mode": true,
+      "all_aliases_match": true
+    }
+  ],
+  "all_48_functions_match_in_configured_16bit_mode": true,
+  "inherited_metadata_only_discrepancies": [
+    {
+      "item": "U4 pin45 alternate function label",
+      "schematic": "DQ15/A20",
+      "datasheet": "I/O15/A21",
+      "effect": "No functional impact in configured 16-bit mode. A21 alternative is used only with BYTE low in 8-bit mode."
+    },
+    {
+      "item": "Legacy package marking in graphic/model",
+      "graphic": "CY62167ELL",
+      "specified_and_ordered": "CY62177ESL-55ZXI",
+      "effect": "Graphic label should be updated to prevent selecting a different IC."
+    }
+  ],
+  "circuit_changes_made": false
+}

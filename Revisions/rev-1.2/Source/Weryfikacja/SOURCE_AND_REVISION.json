@@ -1,0 +1,18 @@
+{
+  "previous_project": {
+    "filename": "PistormX_500_REV1_1_AMS1117.zip",
+    "sha256": "fd6723b1dbac98c0fbe3055dbd3f7326abafacb6ae20c32e0a0effbeed38fbc1"
+  },
+  "previous_PCB_sha256": "3719d00cbad96908fb256a252aa5f540e7c4573f9a8ce7808c4abd74f64c46a3",
+  "final_PCB_sha256": "ed8e434c1003df6eab137f5cdb50d07e1bdd3429755a6b59c7cdf2395c182de2",
+  "accepted_adapter": {
+    "path": "/workspace/scratch/4ef0d624887b/pistorm_adapter2000_20261130/output/MASTER_R03/KiCad/PISTORM_ADAPTER2000_R03.kicad_pcb",
+    "sha256": "ba317d254c6fa12d46c5a770a8667dff7801d5cf909e0cdbfc805db743493fc5"
+  },
+  "alfa_reference": {
+    "path": "/workspace/scratch/4ef0d624887b/pistorm_adapter2000_20261130/sources/PistormX/Alpha/Kicad/PistormX.kicad_pcb",
+    "sha256": "d5546f0532062a83b1d74b4a724d89130ee7a3b3929e389b59ac729256d0a7f6"
+  },
+  "owned_PiStorm_B_basis": "User confirmed identical DIP64/GPIO pattern with ALFA; all104 positions verified against native ALFA and accepted adapter.",
+  "historical_package": "Historia/PISTORM_X_500_REV1_1_POPRZEDNI_KOMPLET.zip"
+}

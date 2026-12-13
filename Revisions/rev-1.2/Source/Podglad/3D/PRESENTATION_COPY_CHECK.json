@@ -1,0 +1,123 @@
+{
+  "production_pcb": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/PistormX500.kicad_pcb",
+  "production_pcb_sha256": "ed8e434c1003df6eab137f5cdb50d07e1bdd3429755a6b59c7cdf2395c182de2",
+  "production_project": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/PistormX500.kicad_pro",
+  "production_project_sha256": "3c870d83aec6eba38cbcc3b3a2ba4197be2aea245da2edcdcc522f726c1dbc94",
+  "presentation_copy": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/Podglad/3D/PISTORM_X_500_REV1_2_3D_ONLY.kicad_pcb",
+  "presentation_copy_sha256": "79c340dfa7cfcc1fde5fa85ae1a99a06a571e8f53f9846d52eef7c2e8549f189",
+  "source_invariant_sha256": "d9e1dc20e26d585c849ec6826240c6803df9965766b1dfce0d680f19781f59c0",
+  "presentation_invariant_sha256": "d9e1dc20e26d585c849ec6826240c6803df9965766b1dfce0d680f19781f59c0",
+  "geometry_electrical_artwork_model_transforms_and_physical_stackup_unchanged": true,
+  "changes": [
+    "model path rebasing for portable preview copy",
+    "F.Mask and B.Mask presentation color Black",
+    "presentation copper finish ENIG"
+  ],
+  "model_count": 17,
+  "models": [
+    {
+      "reference": "C4",
+      "filename": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "J2",
+      "filename": "${KIPRJMOD}/models/Custom_A500/GPIO_2x20_Underside_Male_P2p54_Illustrative.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Custom_A500/GPIO_2x20_Underside_Male_P2p54_Illustrative.wrl",
+      "sha256": "df334f9b900168a16c1e24f58c8a755ce6dfa52cffc714f27eb74f0a321d3160"
+    },
+    {
+      "reference": "J1",
+      "filename": "${KIPRJMOD}/models/Custom_A500/DIP64_Open_Precision_Rows_P2.54_W22.86_Illustrative.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Custom_A500/DIP64_Open_Precision_Rows_P2.54_W22.86_Illustrative.wrl",
+      "sha256": "ade6053c561e4215bce8ed821fd6f55a71013ec527f9c56268e9bdf58a2894f1"
+    },
+    {
+      "reference": "C3",
+      "filename": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "C7",
+      "filename": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "C8",
+      "filename": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "C6",
+      "filename": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "C9",
+      "filename": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "C10",
+      "filename": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "U4",
+      "filename": "${KIPRJMOD}/models/Package_SO.3dshapes/TSOP-I-48_18.4x12mm_P0.5mm.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Package_SO.3dshapes/TSOP-I-48_18.4x12mm_P0.5mm.wrl",
+      "sha256": "b32308968ffd4e0f1977f9dbfbae4265f538e8c4b56d8e82ca2478104c3d4b55"
+    },
+    {
+      "reference": "C5",
+      "filename": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "R1",
+      "filename": "${KIPRJMOD}/models/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+      "sha256": "8ba82403df18104f827f786ef794d9852912dc437e77b62258dc3e6ffe33c5f6"
+    },
+    {
+      "reference": "U1",
+      "filename": "${KIPRJMOD}/models/Package_QFP.3dshapes/TQFP-100_14x14mm_P0.5mm.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Package_QFP.3dshapes/TQFP-100_14x14mm_P0.5mm.wrl",
+      "sha256": "90c80aa0b6c92e78150c007ad67241a85932133b7f705b8e5a7f85b6f0a11d7f"
+    },
+    {
+      "reference": "C1",
+      "filename": "${KIPRJMOD}/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Capacitor_SMD.3dshapes/C_0805_2012Metric.wrl",
+      "sha256": "840481a5fd6d54a48d7a634404a9848de662816075c4569d2484b192c3fb2801"
+    },
+    {
+      "reference": "U2",
+      "filename": "${KIPRJMOD}/models/Package_TO_SOT_SMD.3dshapes/SOT-223.step",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Package_TO_SOT_SMD.3dshapes/SOT-223.step",
+      "sha256": "0660db668a3a32b983ec7b1527316a990bb26bea8773d43e2522b7f80d0f4a1f"
+    },
+    {
+      "reference": "C2",
+      "filename": "${KIPRJMOD}/models/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-3216-18_Kemet-A.step",
+      "sha256": "eb8dd8439d7308bedc45f035fb97ba75c9c8db4ae2913256dfb99050e00be2f0"
+    },
+    {
+      "reference": "R2",
+      "filename": "${KIPRJMOD}/models/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+      "resolved_path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/models/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl",
+      "sha256": "8ba82403df18104f827f786ef794d9852912dc437e77b62258dc3e6ffe33c5f6"
+    }
+  ],
+  "footprint_count": 22,
+  "production_source_unchanged": true
+}

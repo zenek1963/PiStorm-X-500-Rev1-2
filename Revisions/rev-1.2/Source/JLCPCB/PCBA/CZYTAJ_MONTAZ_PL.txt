@@ -1,0 +1,17 @@
+PISTORM X 500 REV. 1.2 — montaż SMT
+
+BOM i CPL dotyczą 15 elementów C/R/U. Współrzędne wszystkich elementów SMT
+są takie same jak w zatwierdzonej wersji REV. 1.1; porównano je z nową PCB.
+Przeniesiono tylko złącza/otwory THT. Osie CPL: X w prawo, Y do góry, mm;
+warstwa Bottom bez dodatkowego odbicia X; kąty według KiCad, jak poprzednio.
+
+J1: dwa otwarte rzędy styków CPU, 2×32, 2,54 mm, rozstaw 22,86 mm.
+J2: 2×20 szpilek GPIO, raster 2,54 mm, lutowane OD SPODU dla adaptera.
+Dobierz długości szpilek i wysokości obu złączy do wspólnej płaszczyzny
+osadzenia w gniazdach adaptera. Podgląd modeli nie kwalifikuje tych wysokości.
+J3 PROG i J4 OVR pozostają opcjonalne. JP2 zachowuje stan bazowej wersji.
+
+Obsada i przypisania LCSC pochodzą z wcześniejszego BOM. Nie sprawdzano
+bieżącego magazynu/aktualnej oferty usług montażowych. Puste LCSC wymagają
+wyboru części albo dostarczenia własnych. U2: AMS1117-3.3 SOT-223; nie U3.
+C2: 22 µF tantalowy MnO2, polaryzowany; zachowaj wskazany plus.

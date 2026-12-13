@@ -1,0 +1,2400 @@
+{
+  "pcb": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/output/MASTER_REV1_2/KiCad/PistormX500.kicad_pcb",
+  "pcb_sha256": "ed8e434c1003df6eab137f5cdb50d07e1bdd3429755a6b59c7cdf2395c182de2",
+  "native_kicad_version": "9.0.2+dfsg-1",
+  "copper_layers": 4,
+  "pad_net_changes_excluding_BERR_singleton_rename": [],
+  "all_original_electrical_groups_preserved": true,
+  "connector_geometry_checked_pads": 104,
+  "connector_geometry_mismatches": [],
+  "AMS1117_pinout_OK": true,
+  "AMS1117_pins": [
+    [
+      "1",
+      "GND"
+    ],
+    [
+      "2",
+      "+3.3V"
+    ],
+    [
+      "2",
+      "+3.3V"
+    ],
+    [
+      "3",
+      "+5V"
+    ]
+  ],
+  "GPIO_3V3_pins_1_17_remain_NC": true,
+  "DRC_violations": 0,
+  "DRC_unconnected": 0,
+  "DRC_schematic_parity": 0,
+  "ERC_violations": 0,
+  "ERC_by_type": {},
+  "PASS": true,
+  "tracks_by_layer": {
+    "F.Cu": 1112,
+    "B.Cu": 969,
+    "In2.Cu": 1768,
+    "In1.Cu": 276
+  },
+  "via_types": {
+    "3": 204
+  },
+  "non_through_vias": [],
+  "stackup": [
+    {
+      "layer": "F.SilkS",
+      "thickness_mm": 0
+    },
+    {
+      "layer": "F.Paste",
+      "thickness_mm": 0
+    },
+    {
+      "layer": "F.Mask",
+      "thickness_mm": 0.01
+    },
+    {
+      "layer": "F.Cu",
+      "thickness_mm": 0.035
+    },
+    {
+      "layer": "dielectric 1",
+      "thickness_mm": 0.18
+    },
+    {
+      "layer": "In1.Cu",
+      "thickness_mm": 0.035
+    },
+    {
+      "layer": "dielectric 2",
+      "thickness_mm": 1.08
+    },
+    {
+      "layer": "In2.Cu",
+      "thickness_mm": 0.035
+    },
+    {
+      "layer": "dielectric 3",
+      "thickness_mm": 0.18
+    },
+    {
+      "layer": "B.Cu",
+      "thickness_mm": 0.035
+    },
+    {
+      "layer": "B.Mask",
+      "thickness_mm": 0.01
+    },
+    {
+      "layer": "B.Paste",
+      "thickness_mm": 0
+    },
+    {
+      "layer": "B.SilkS",
+      "thickness_mm": 0
+    }
+  ],
+  "stackup_total_mm": 1.6,
+  "board_thickness_mm": 1.6,
+  "In1_GND_zone_UUIDs": [
+    "8bd8b943-316e-4868-b250-f53bc42b44fd"
+  ],
+  "In1_non_GND_tracks": [
+    {
+      "uuid": "16bdbd0f-655a-4afe-ae07-bcdb22ec2f0b",
+      "net": "+3.3V"
+    },
+    {
+      "uuid": "1ac4f5bf-06f4-4ff7-a7d9-1afa8dbb1b89",
+      "net": "+3.3V"
+    },
+    {
+      "uuid": "4ff2e0df-0e3f-4255-9137-be7e3d8cd01e",
+      "net": "+3.3V"
+    },
+    {
+      "uuid": "74a7b16c-bcc5-44e3-b091-9b9b7a301a2b",
+      "net": "+3.3V"
+    },
+    {
+      "uuid": "87056c82-11af-4c2e-ad27-f4da76dd1adb",
+      "net": "+3.3V"
+    },
+    {
+      "uuid": "a1a49b35-ed23-4f66-8f3c-ebfcc6ed11d5",
+      "net": "+3.3V"
+    },
+    {
+      "uuid": "c5a5c75f-e670-4b83-9b27-a5fe962e3fb5",
+      "net": "+3.3V"
+    },
+    {
+      "uuid": "dfeddc5d-8d21-4d6c-baf9-4a806f734c5b",
+      "net": "+3.3V"
+    },
+    {
+      "uuid": "e4f1676b-f84c-45ce-b457-f42b5dc77c91",
+      "net": "+3.3V"
+    },
+    {
+      "uuid": "08dd24b2-1213-4e8a-9e38-a115ce91366f",
+      "net": "/A3"
+    },
+    {
+      "uuid": "092bd43a-1751-4625-9fa6-e66b069d5c6f",
+      "net": "/A3"
+    },
+    {
+      "uuid": "0af17a77-dc4c-433a-b357-872b45958a61",
+      "net": "/A3"
+    },
+    {
+      "uuid": "195cd32b-df37-4753-8158-9b6939bd2950",
+      "net": "/A3"
+    },
+    {
+      "uuid": "250f3dae-5af2-486b-bb83-cdc326f5bb29",
+      "net": "/A3"
+    },
+    {
+      "uuid": "3b5e7068-b7e0-4615-a3cb-cf137e0375b9",
+      "net": "/A3"
+    },
+    {
+      "uuid": "5e1e3414-46a1-40ce-864a-1f34b6ed95c8",
+      "net": "/A3"
+    },
+    {
+      "uuid": "6105ca6f-207a-4db2-8b77-6a319d2789b0",
+      "net": "/A3"
+    },
+    {
+      "uuid": "67753aff-1798-40b3-8db4-756fdbcbfbbe",
+      "net": "/A3"
+    },
+    {
+      "uuid": "7095309a-aec2-4e72-82db-02397160e06e",
+      "net": "/A3"
+    },
+    {
+      "uuid": "71b4ffcf-080b-4e8a-93d3-e4334641ea1d",
+      "net": "/A3"
+    },
+    {
+      "uuid": "79401db7-acbb-4bbe-bfbe-c2cbadda063f",
+      "net": "/A3"
+    },
+    {
+      "uuid": "79af9c0a-a371-4299-9639-e04ec6689534",
+      "net": "/A3"
+    },
+    {
+      "uuid": "865385de-ae23-4b91-b280-5dda44674b14",
+      "net": "/A3"
+    },
+    {
+      "uuid": "8b9af083-e091-4d35-a12d-210cef0f9a37",
+      "net": "/A3"
+    },
+    {
+      "uuid": "8e598ffc-227b-4c5c-a592-f4797151acf3",
+      "net": "/A3"
+    },
+    {
+      "uuid": "92d455cc-8ee5-40b0-91dc-895a1f395cb7",
+      "net": "/A3"
+    },
+    {
+      "uuid": "9cfa879f-0b92-4bf1-8078-47020da25863",
+      "net": "/A3"
+    },
+    {
+      "uuid": "9d6acb63-32af-4a8c-a7c7-2e0a5689a09a",
+      "net": "/A3"
+    },
+    {
+      "uuid": "a538543e-a326-42be-9ef2-8c3eff960371",
+      "net": "/A3"
+    },
+    {
+      "uuid": "a82cefe9-b61d-4543-8627-091016182526",
+      "net": "/A3"
+    },
+    {
+      "uuid": "b9b72fb0-12b1-41ab-a2ba-4db54979ae66",
+      "net": "/A3"
+    },
+    {
+      "uuid": "bfb77139-a721-4542-a596-5bf8d50a713d",
+      "net": "/A3"
+    },
+    {
+      "uuid": "c2fe2ad1-0b0d-4d10-9383-b30aebc1b153",
+      "net": "/A3"
+    },
+    {
+      "uuid": "c537f622-b5ec-42f4-9266-cdaae8456d39",
+      "net": "/A3"
+    },
+    {
+      "uuid": "c77167db-8470-4ead-b5f2-349329117f97",
+      "net": "/A3"
+    },
+    {
+      "uuid": "e3224ba5-14b2-4f05-9740-9977bc34d8e6",
+      "net": "/A3"
+    },
+    {
+      "uuid": "eb22efb6-87f3-427d-9806-d9be16cbcf31",
+      "net": "/A3"
+    },
+    {
+      "uuid": "ed7bb4c5-48fd-4063-8ba8-cef08252b255",
+      "net": "/A3"
+    },
+    {
+      "uuid": "6a9a1b9a-a1e6-4612-ae01-c9d5babcd25d",
+      "net": "/A16"
+    },
+    {
+      "uuid": "c97c9c84-44fe-4ab8-bcba-8e5823a0fe2d",
+      "net": "/A16"
+    },
+    {
+      "uuid": "0a54d076-9c8e-4c2f-92e0-ef091e4cefb0",
+      "net": "/A15"
+    },
+    {
+      "uuid": "13bb2795-ae93-4819-af2b-22d5756196e6",
+      "net": "/A15"
+    },
+    {
+      "uuid": "16097f56-dee0-4233-9240-e6e122a932f0",
+      "net": "/A15"
+    },
+    {
+      "uuid": "2ea4cb4b-dee2-4376-a715-84b4475375ae",
+      "net": "/A15"
+    },
+    {
+      "uuid": "314ec8b6-0107-4745-9ee7-2df94e516083",
+      "net": "/A15"
+    },
+    {
+      "uuid": "399e12cc-19ff-47db-a304-2234c54b4bf0",
+      "net": "/A15"
+    },
+    {
+      "uuid": "3f09a837-3fbf-4e97-a068-0246ba741b96",
+      "net": "/A15"
+    },
+    {
+      "uuid": "4dc40d3e-80e4-4279-a687-9f0b423611a4",
+      "net": "/A15"
+    },
+    {
+      "uuid": "4df023b9-b5ae-44e6-83e9-e20d0d52a8bb",
+      "net": "/A15"
+    },
+    {
+      "uuid": "5211bb7b-1bf2-4ae5-bdc1-08841450b033",
+      "net": "/A15"
+    },
+    {
+      "uuid": "5c7c8cd3-7645-4f36-83d1-c157c724bcc8",
+      "net": "/A15"
+    },
+    {
+      "uuid": "5f1f5b10-7cc3-4658-a79b-ef6b784bf546",
+      "net": "/A15"
+    },
+    {
+      "uuid": "7da1c025-d8ea-47c2-8b04-ff6c80982759",
+      "net": "/A15"
+    },
+    {
+      "uuid": "92a22b7a-f326-4869-84c1-008e27d987df",
+      "net": "/A15"
+    },
+    {
+      "uuid": "a487491d-416d-46ee-b3e7-6f9c08ebb7c4",
+      "net": "/A15"
+    },
+    {
+      "uuid": "a5b29512-405a-463d-94a0-7e41b822bcb6",
+      "net": "/A15"
+    },
+    {
+      "uuid": "ae43bae0-dd1a-4a0a-af4b-55c3b4995f07",
+      "net": "/A15"
+    },
+    {
+      "uuid": "af9f9e44-23d7-4da3-a21e-68a84438d83a",
+      "net": "/A15"
+    },
+    {
+      "uuid": "c39ca734-6661-4896-a834-a903f763e609",
+      "net": "/A15"
+    },
+    {
+      "uuid": "c69646a0-3abc-4350-b30f-cd31af1ce09d",
+      "net": "/A15"
+    },
+    {
+      "uuid": "c994610c-9502-4ed0-885e-7429c933e20f",
+      "net": "/A15"
+    },
+    {
+      "uuid": "d008ff21-d85b-4bf8-9a86-8eeb17112940",
+      "net": "/A15"
+    },
+    {
+      "uuid": "d9a2824c-3149-45c3-a068-4c18b4b99f1b",
+      "net": "/A15"
+    },
+    {
+      "uuid": "dfef3fb3-ada7-4a56-b565-51c11fcee774",
+      "net": "/A15"
+    },
+    {
+      "uuid": "eeb247fe-060b-4b76-ae25-1077511a334c",
+      "net": "/A15"
+    },
+    {
+      "uuid": "f1ae06bd-5d06-4c76-bc6a-6b959e8c3ffa",
+      "net": "/A15"
+    },
+    {
+      "uuid": "f44f9e3b-6d91-4c8b-898d-92ef8f1dcfa4",
+      "net": "/A15"
+    },
+    {
+      "uuid": "fb8c8a5a-639a-4493-a941-2cc3a20cf962",
+      "net": "/A15"
+    },
+    {
+      "uuid": "fdc2467f-3f42-4d00-b3c7-e3bcd8492fba",
+      "net": "/A15"
+    },
+    {
+      "uuid": "15f3b515-153e-402e-9180-19484cc329df",
+      "net": "/A14"
+    },
+    {
+      "uuid": "1ba9ea31-ba6e-4ad5-859a-b0694d604145",
+      "net": "/A14"
+    },
+    {
+      "uuid": "1e20819d-9286-4e2b-9cb5-915729b86041",
+      "net": "/A14"
+    },
+    {
+      "uuid": "1f24db02-8602-49f3-bf4f-5a40830d32fd",
+      "net": "/A14"
+    },
+    {
+      "uuid": "21954e12-81f2-4111-b158-9f7d12760f2b",
+      "net": "/A14"
+    },
+    {
+      "uuid": "28f1ab12-ee39-4cff-892d-b7c4807b2bbf",
+      "net": "/A14"
+    },
+    {
+      "uuid": "29cfb2a1-16dd-4a6a-8bb6-0c8ced1a9400",
+      "net": "/A14"
+    },
+    {
+      "uuid": "2c19f220-7995-4da0-af33-4694af37fb69",
+      "net": "/A14"
+    },
+    {
+      "uuid": "328ed101-9d42-4eb2-a157-55013a0b6ff6",
+      "net": "/A14"
+    },
+    {
+      "uuid": "33b78f13-6fa1-4e44-9384-b019c1d10938",
+      "net": "/A14"
+    },
+    {
+      "uuid": "3fcb6045-1833-472f-8ebe-de9c60cbaced",
+      "net": "/A14"
+    },
+    {
+      "uuid": "45834658-7152-404c-aba0-a0198f5976cb",
+      "net": "/A14"
+    },
+    {
+      "uuid": "4cec7b35-1d9d-4bea-bcd0-79afbbe05cb0",
+      "net": "/A14"
+    },
+    {
+      "uuid": "532dae95-cbb7-493b-beeb-c0a4d976e2b7",
+      "net": "/A14"
+    },
+    {
+      "uuid": "58b08706-575d-4a29-83b2-365927a3e8f1",
+      "net": "/A14"
+    },
+    {
+      "uuid": "5dc3c4a4-6587-407d-9b91-828062929f09",
+      "net": "/A14"
+    },
+    {
+      "uuid": "5f6ab858-75c6-4b05-865f-79682a3f7724",
+      "net": "/A14"
+    },
+    {
+      "uuid": "615558d4-4b62-4e04-8082-edff8da44e23",
+      "net": "/A14"
+    },
+    {
+      "uuid": "6957dde3-c851-4a2c-8896-eee7b9cdeb21",
+      "net": "/A14"
+    },
+    {
+      "uuid": "6986a50b-2fba-4a7e-ac44-60ecc7dd3ff7",
+      "net": "/A14"
+    },
+    {
+      "uuid": "8200ab3c-f541-4b05-8956-1b9879781ecb",
+      "net": "/A14"
+    },
+    {
+      "uuid": "90647135-e245-47da-9118-23c90d2abf55",
+      "net": "/A14"
+    },
+    {
+      "uuid": "959018a1-75c5-4d83-a0be-5ba54796d950",
+      "net": "/A14"
+    },
+    {
+      "uuid": "a036709b-1feb-4286-8165-178333f22e17",
+      "net": "/A14"
+    },
+    {
+      "uuid": "b5007a12-1f20-4c98-89ac-0b88032fe502",
+      "net": "/A14"
+    },
+    {
+      "uuid": "c4a269d0-c2a6-4389-936e-06b7ee87d397",
+      "net": "/A14"
+    },
+    {
+      "uuid": "d450b321-3a89-4981-93c5-61d685eb8b12",
+      "net": "/A14"
+    },
+    {
+      "uuid": "d62d832d-1170-4c9e-bfc4-e99780699cf5",
+      "net": "/A14"
+    },
+    {
+      "uuid": "e34322e4-908e-44eb-a0d5-6b1697ca1ea1",
+      "net": "/A14"
+    },
+    {
+      "uuid": "e79c898e-43af-4d6b-b970-94b1970cae10",
+      "net": "/A14"
+    },
+    {
+      "uuid": "eff6938f-4359-4687-bbb5-f21a0ccb1033",
+      "net": "/A14"
+    },
+    {
+      "uuid": "01a0652c-1054-4c6e-8f16-05cfe68c8a9d",
+      "net": "/A13"
+    },
+    {
+      "uuid": "2883500e-e1a7-4b4d-8100-998a9820d348",
+      "net": "/A13"
+    },
+    {
+      "uuid": "2a7d0299-7797-4133-b4d4-bac560ba394f",
+      "net": "/A13"
+    },
+    {
+      "uuid": "40285b65-adbd-4ad5-9009-e6f09b4a9798",
+      "net": "/A13"
+    },
+    {
+      "uuid": "491e5d96-7313-4475-af83-d46c37f1bfc3",
+      "net": "/A13"
+    },
+    {
+      "uuid": "7b2d43cb-0251-45e1-a7ae-c5ef4ea28710",
+      "net": "/A13"
+    },
+    {
+      "uuid": "893a78be-860d-4ca7-a22b-707f9005e1dd",
+      "net": "/A13"
+    },
+    {
+      "uuid": "911775dc-f35c-4a03-8ef4-4d245759d2e9",
+      "net": "/A13"
+    },
+    {
+      "uuid": "a4a8afe4-1c0f-4ce8-b375-acda8e55079a",
+      "net": "/A13"
+    },
+    {
+      "uuid": "a921e7b3-8784-4df2-9d59-cc9fec79a0f4",
+      "net": "/A13"
+    },
+    {
+      "uuid": "aab78253-fdf7-4fc4-846d-8f0a84734919",
+      "net": "/A13"
+    },
+    {
+      "uuid": "be0c6cf8-bf6b-4be6-a65b-a2eee4ec3e4d",
+      "net": "/A13"
+    },
+    {
+      "uuid": "bf82a677-3ef0-4035-aa76-53a3d12c64e6",
+      "net": "/A13"
+    },
+    {
+      "uuid": "caeac322-1efd-46ad-bf8e-e2141e813db8",
+      "net": "/A13"
+    },
+    {
+      "uuid": "da40a983-28b4-4fd9-91f6-1112024b9af8",
+      "net": "/A13"
+    },
+    {
+      "uuid": "dad1d29e-d04d-4070-a083-a2a50280f356",
+      "net": "/A13"
+    },
+    {
+      "uuid": "fc71a92c-2da5-4811-8a7b-eee36b4c32fe",
+      "net": "/A13"
+    },
+    {
+      "uuid": "20454cc5-974f-40aa-94de-b63bdb25707f",
+      "net": "/A7"
+    },
+    {
+      "uuid": "468c7ad8-3bdc-47a3-b4c4-c195ca4bde8b",
+      "net": "/A7"
+    },
+    {
+      "uuid": "4a0ca0ad-317f-4e56-983c-2a2cd6ffec25",
+      "net": "/A7"
+    },
+    {
+      "uuid": "5ae9644d-ac09-4704-b17d-1c74795ea1d4",
+      "net": "/A7"
+    },
+    {
+      "uuid": "5f6e4d42-6c83-4374-888e-5cb0d2349037",
+      "net": "/A7"
+    },
+    {
+      "uuid": "60929e5b-739d-46ae-95b9-2bae848380e7",
+      "net": "/A7"
+    },
+    {
+      "uuid": "7ed21557-1548-45cb-92d6-70e4ceaeea00",
+      "net": "/A7"
+    },
+    {
+      "uuid": "8a5f8ce5-d403-4316-b172-de6e1e9eb779",
+      "net": "/A7"
+    },
+    {
+      "uuid": "98f53784-9b9d-474e-87c7-94f8efc6223c",
+      "net": "/A7"
+    },
+    {
+      "uuid": "a77295c4-d2d2-4aa0-8391-8528ef5ea11a",
+      "net": "/A7"
+    },
+    {
+      "uuid": "afd7adc2-2382-4c53-83c7-1f42d23c5389",
+      "net": "/A7"
+    },
+    {
+      "uuid": "b29703ca-36a5-4081-b824-5a4add4d84c2",
+      "net": "/A7"
+    },
+    {
+      "uuid": "b7141d35-42f2-47b3-8c57-1cf4047a2fac",
+      "net": "/A7"
+    },
+    {
+      "uuid": "c6e6f8f6-c870-4b3b-a106-b99b76c06662",
+      "net": "/A7"
+    },
+    {
+      "uuid": "c77128df-e312-414a-aece-d8238cf79b41",
+      "net": "/A7"
+    },
+    {
+      "uuid": "e01a74ef-eada-4add-ac5f-c19e8f440c65",
+      "net": "/A7"
+    },
+    {
+      "uuid": "f0b3b01e-bc31-4997-bf2e-13aedc5efca5",
+      "net": "/A7"
+    },
+    {
+      "uuid": "f63c80d6-e311-4e22-be8e-781605f0b2c6",
+      "net": "/A7"
+    },
+    {
+      "uuid": "0004fa13-4f2e-4c78-b626-221a181c6f07",
+      "net": "/A5"
+    },
+    {
+      "uuid": "02331e25-0563-4a20-8289-50ab048f3b31",
+      "net": "/A5"
+    },
+    {
+      "uuid": "09b8cd77-8d8d-4c79-84eb-4fd9fb90fcfe",
+      "net": "/A5"
+    },
+    {
+      "uuid": "0c1f6bf0-56e1-4050-be73-8f459aad86e9",
+      "net": "/A5"
+    },
+    {
+      "uuid": "0e6a5557-8631-45fe-bd66-730b95aa30c5",
+      "net": "/A5"
+    },
+    {
+      "uuid": "0f511164-fbf4-4a39-806f-2ed200bb31ba",
+      "net": "/A5"
+    },
+    {
+      "uuid": "104a9ebf-c12a-4562-b581-52c3a0ff55d9",
+      "net": "/A5"
+    },
+    {
+      "uuid": "165ec309-2453-4b3e-bd91-d9376273c9fa",
+      "net": "/A5"
+    },
+    {
+      "uuid": "2b9f5f14-af61-4d8f-80a2-6a5143342f02",
+      "net": "/A5"
+    },
+    {
+      "uuid": "303d2cbb-8c18-4e1a-a5ae-b03dbb9b90f6",
+      "net": "/A5"
+    },
+    {
+      "uuid": "3394dc81-dee8-426a-bd6f-a35ab5928c0a",
+      "net": "/A5"
+    },
+    {
+      "uuid": "3430074e-980c-4b82-abfe-1a05197e9957",
+      "net": "/A5"
+    },
+    {
+      "uuid": "4032c1af-7dd8-4b84-85d3-99cc2837d605",
+      "net": "/A5"
+    },
+    {
+      "uuid": "4c46a20e-505f-46d8-96f2-155302d06223",
+      "net": "/A5"
+    },
+    {
+      "uuid": "4c74ce9c-afa2-462c-bbb1-13bf665ff721",
+      "net": "/A5"
+    },
+    {
+      "uuid": "4e068cf2-9eaf-433a-b5f3-e152c09fd720",
+      "net": "/A5"
+    },
+    {
+      "uuid": "50a24a7c-26c4-4c43-9f44-32de21b61011",
+      "net": "/A5"
+    },
+    {
+      "uuid": "50baa647-e5ba-45ae-90b8-81154d76930d",
+      "net": "/A5"
+    },
+    {
+      "uuid": "598bd3ca-e9a3-4ddb-bddc-8a2a4cc770fa",
+      "net": "/A5"
+    },
+    {
+      "uuid": "69afd48a-2299-461d-b2bc-0567c046c854",
+      "net": "/A5"
+    },
+    {
+      "uuid": "6a2a11e5-ea27-4025-be10-db7c2196b0da",
+      "net": "/A5"
+    },
+    {
+      "uuid": "78af3e18-48ba-418b-9a45-ae7e91ceeb9c",
+      "net": "/A5"
+    },
+    {
+      "uuid": "79246c45-3bcd-4411-9dc2-ad15b83f416b",
+      "net": "/A5"
+    },
+    {
+      "uuid": "7a14cf0b-230d-4063-9d92-a4ad4d8dea92",
+      "net": "/A5"
+    },
+    {
+      "uuid": "815e4fa7-2cec-4be8-a643-ce892d600980",
+      "net": "/A5"
+    },
+    {
+      "uuid": "8353a1b1-f94e-4353-8a51-9bfb0ea0187f",
+      "net": "/A5"
+    },
+    {
+      "uuid": "83922ce8-81fd-40f7-96f5-eca470ceb8a8",
+      "net": "/A5"
+    },
+    {
+      "uuid": "87c47a57-b550-4dba-a88a-b1df31c74078",
+      "net": "/A5"
+    },
+    {
+      "uuid": "884fc3bc-23ab-4afa-9f9d-9d5e1e758fde",
+      "net": "/A5"
+    },
+    {
+      "uuid": "9fb13e52-0a54-45df-bf82-9a2b1110c040",
+      "net": "/A5"
+    },
+    {
+      "uuid": "a0d2197c-561a-4102-9b50-c9a3796e07cf",
+      "net": "/A5"
+    },
+    {
+      "uuid": "a7865cbb-ff91-4d1c-9112-c7dde136bd0a",
+      "net": "/A5"
+    },
+    {
+      "uuid": "ac8e840c-a224-4d32-9a8f-635a5bd15507",
+      "net": "/A5"
+    },
+    {
+      "uuid": "bcdb9246-27cc-4620-8536-067ab8325b85",
+      "net": "/A5"
+    },
+    {
+      "uuid": "bf4a1334-64c1-4e9e-ad63-567298308c42",
+      "net": "/A5"
+    },
+    {
+      "uuid": "bfc63ec7-cdf2-41de-be58-b15c42efb75a",
+      "net": "/A5"
+    },
+    {
+      "uuid": "c2fbef78-9090-4068-b9e1-edf7832ef0c2",
+      "net": "/A5"
+    },
+    {
+      "uuid": "ca733136-b302-44f2-b543-12ac3023a2c1",
+      "net": "/A5"
+    },
+    {
+      "uuid": "d1d6e49c-e18c-46f7-9d42-f1744d6f5df9",
+      "net": "/A5"
+    },
+    {
+      "uuid": "da202812-fca4-4ff0-8ca5-619ee8d73b89",
+      "net": "/A5"
+    },
+    {
+      "uuid": "ebaa01cc-e7e0-4492-9a9d-bbf459eb28b7",
+      "net": "/A5"
+    },
+    {
+      "uuid": "eda5c073-79b1-44fd-8a16-2ecf0974815e",
+      "net": "/A5"
+    },
+    {
+      "uuid": "f5924527-4833-489a-a5ab-4b8c8ac072ed",
+      "net": "/A5"
+    },
+    {
+      "uuid": "fc36eef7-db2e-4024-a0a9-f37dee071cfe",
+      "net": "/A5"
+    },
+    {
+      "uuid": "0051062f-669d-4c9b-9442-7e5161feb2fc",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "0b57ee8c-b797-40c0-9fad-42f6aecc7e31",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "25e0970f-811c-4d70-b2d4-55f2b4f9052a",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "3036fe2c-3ff2-4bc6-8de4-b7e7c8d866c4",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "33913541-628d-4e41-9c18-1fb19e167b7d",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "35ffb602-069e-4bd2-abb8-66f8cf6b402c",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "360b985b-a115-44f6-914d-d6a33cd4c690",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "4668b8a3-3840-4040-9c3f-d27915296350",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "6a964bd3-0d9d-40ef-b5ed-d4a9f27bbd44",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "75ca75f1-7b18-4baa-a877-acde10aabfd6",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "7725d8bc-e206-4049-bf0f-fc879d69be3b",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "832dbf15-11b1-4001-8a73-c5616ebe1189",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "8a133706-230b-4614-a66f-8d097dc9acfd",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "906bbbf2-a7bc-48e4-8b9b-aaa7ae1463c3",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "a0511a3b-8022-4f61-8e44-b0444fe0ba6b",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "b154b694-3145-486c-9949-be33a04581d2",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "bc7b41f1-4951-480d-991e-7ae638985cd6",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "c69bcad7-dd60-4269-930e-581c7b8584d9",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "cfe2774f-ea29-47e8-859f-b8074798cd66",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "d008ecb2-0cc9-46e3-9db3-435e18cb298a",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "d3632a90-8038-4698-a1bd-93e3dc4ada26",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "ea900d49-686f-4588-a577-d86fccc0a83b",
+      "net": "/TCK"
+    },
+    {
+      "uuid": "0858c9d4-1a6b-4ff1-b48f-564320df8c63",
+      "net": "/SD11"
+    },
+    {
+      "uuid": "0ed90cf8-33d2-47ca-8227-51dfa27db4de",
+      "net": "/SD11"
+    },
+    {
+      "uuid": "1c6d9781-cae7-4080-a18a-d70323a769b8",
+      "net": "/SD11"
+    },
+    {
+      "uuid": "2082312a-23cd-4ea6-9835-bbd44990daa0",
+      "net": "/SD11"
+    },
+    {
+      "uuid": "290a955b-d474-460a-a19a-8293e4d68aab",
+      "net": "/SD11"
+    },
+    {
+      "uuid": "52b56aab-71ad-41dd-86c4-57b9bbaa42c5",
+      "net": "/SD11"
+    },
+    {
+      "uuid": "55c6a10a-c678-4ece-b7b5-320654ad6c05",
+      "net": "/SD11"
+    },
+    {
+      "uuid": "69491a64-2b16-4510-bdd4-00f18945a9ca",
+      "net": "/SD11"
+    },
+    {
+      "uuid": "8ea3e85a-3b65-4db6-9a72-831bbcfc0362",
+      "net": "/SD11"
+    },
+    {
+      "uuid": "b676e961-a871-4e84-a539-d68778fc01ed",
+      "net": "/SD11"
+    },
+    {
+      "uuid": "d3aa713d-8a70-486b-a3d2-23346b69724c",
+      "net": "/SD11"
+    },
+    {
+      "uuid": "e9726cdd-ed21-41f0-8cbe-3de18348406f",
+      "net": "/SD11"
+    },
+    {
+      "uuid": "fd698d49-a615-4771-a3c0-5bcf4f2fc8a5",
+      "net": "/SD11"
+    },
+    {
+      "uuid": "00ee98fb-484f-48d2-bfaa-50484c92ea84",
+      "net": "/PI_RD"
+    },
+    {
+      "uuid": "169d0be1-7d62-4e64-ab13-c4389d62804f",
+      "net": "/PI_RD"
+    },
+    {
+      "uuid": "1d81026f-1f8d-40b3-9473-24cd0975b315",
+      "net": "/PI_RD"
+    },
+    {
+      "uuid": "4b1619a4-078c-41f7-8eb9-514087c59c96",
+      "net": "/PI_RD"
+    },
+    {
+      "uuid": "4fdcc408-d2d4-4238-966e-a4614ea66cad",
+      "net": "/PI_RD"
+    },
+    {
+      "uuid": "58fc80bd-613b-4c09-8e19-19f1161508cd",
+      "net": "/PI_RD"
+    },
+    {
+      "uuid": "5abe3d03-aa49-44c1-81e1-b1e3fa063469",
+      "net": "/PI_RD"
+    },
+    {
+      "uuid": "7dd5c9b4-30ae-48d8-aa5b-5555fe071c4c",
+      "net": "/PI_RD"
+    },
+    {
+      "uuid": "ccb02e6d-c5e7-4c70-9d90-3a2991fad5ba",
+      "net": "/PI_RD"
+    },
+    {
+      "uuid": "e8cd2693-cbf6-4a4f-9d7f-c0b67e9424a0",
+      "net": "/PI_RD"
+    },
+    {
+      "uuid": "eaee692c-3b9f-47f2-8b50-7acc529124b5",
+      "net": "/PI_RD"
+    },
+    {
+      "uuid": "f9ebef11-26a4-4d9d-858d-b316932e88dc",
+      "net": "/PI_RD"
+    },
+    {
+      "uuid": "45a43030-3d2d-4da5-ae13-f1bb0d7112d3",
+      "net": "/TDO"
+    },
+    {
+      "uuid": "6d961a51-9ef0-4700-a842-5c757f8e4aa5",
+      "net": "/TDO"
+    },
+    {
+      "uuid": "72f8a85c-4f97-40a9-939f-d4a9f62f081d",
+      "net": "/TDO"
+    },
+    {
+      "uuid": "77d73db8-4c08-4faa-b2bd-12777cfa1974",
+      "net": "/TDO"
+    },
+    {
+      "uuid": "7f9e4577-9b5c-48dc-a240-c7b41f248c56",
+      "net": "/TDO"
+    },
+    {
+      "uuid": "83366d87-2736-469b-bc8e-f2ca7880bd55",
+      "net": "/TDO"
+    },
+    {
+      "uuid": "8f2cd705-7c2a-4122-b455-730111517477",
+      "net": "/TDO"
+    },
+    {
+      "uuid": "92024b72-482d-4743-a62e-048ddd9ead9a",
+      "net": "/TDO"
+    },
+    {
+      "uuid": "9bac8193-e214-48a1-bb97-0001220d23ee",
+      "net": "/TDO"
+    },
+    {
+      "uuid": "a2152559-61ef-4465-8be2-62fd0bbd4aed",
+      "net": "/TDO"
+    },
+    {
+      "uuid": "b2c9a4fe-3839-4ad0-98a2-4436d9a5267c",
+      "net": "/TDO"
+    },
+    {
+      "uuid": "cd6adcc8-417d-4048-87a0-5e3809dc96d4",
+      "net": "/TDO"
+    },
+    {
+      "uuid": "e970851e-ca95-4346-9e96-376f4d6999ea",
+      "net": "/TDO"
+    },
+    {
+      "uuid": "1ec69b2e-ce4d-48d7-9165-d6b4bce6a627",
+      "net": "/SD1"
+    },
+    {
+      "uuid": "32093617-c637-4dbc-8076-0efb23adada0",
+      "net": "/SD1"
+    },
+    {
+      "uuid": "727e3086-24cf-41a5-b668-0da79911d84d",
+      "net": "/SD1"
+    },
+    {
+      "uuid": "aa0b0e6c-1e97-4dfa-b430-297200c17e25",
+      "net": "/SD1"
+    },
+    {
+      "uuid": "b8e9ce85-9905-4765-b55c-da689f5e1c40",
+      "net": "/SD1"
+    },
+    {
+      "uuid": "eb45bda4-1eb8-431d-9548-45ee34873e6c",
+      "net": "/SD1"
+    },
+    {
+      "uuid": "f99a82ac-ee13-419e-9b0c-8354326c3d22",
+      "net": "/SD1"
+    },
+    {
+      "uuid": "24b67061-9c51-4a31-a26b-7f26d6cdf6d3",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "30b70baf-7cab-4f39-a45d-4924b58b5c0c",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "36695a61-1403-462e-a264-e7dd7e1c150f",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "43599ff4-6a42-4e6b-b7b7-2bd862511a92",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "51b7df71-a1fb-4770-8111-75199f808f95",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "5c2aa723-1a76-494d-aab0-1f825e7266f2",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "5c8b9bcd-b9d9-4c15-8e17-b0252a8ee554",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "6179b3f2-6af2-4ed8-95ab-72d170790b51",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "626e6660-61a2-4923-af29-b66b4e451295",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "6ccccce1-37b5-4cd5-935f-031b53811a31",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "6d50735b-43dc-483a-829f-fdb63317df25",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "6d9916e1-4ec6-4882-b78b-6fe2bee1ba0f",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "74c9a3a5-b516-4108-ab4d-6f8fdd000897",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "7cbf452a-8d9a-441e-a2fd-8f9d3c8ba09a",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "8331e3fd-ad91-4e1c-a255-0f34548e27bf",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "853a355e-d07e-4cea-bd5e-fcaca8107343",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "8732a941-9aea-4f06-9d78-1f43c31a98f7",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "875d4d9e-ded1-4126-86e5-a7e2bcde306f",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "8c972524-ece4-4bfa-a14c-f37d5859d6cc",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "945dcc00-7de8-45e5-a94e-8b4eee19314b",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "98a8c397-8578-497f-be06-452cd4661b23",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "a60b8a6f-4a15-4c59-aa4c-4c883bdbb62f",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "abf3ec25-466d-4272-8611-bebd7ce8c1e0",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "b3d8392e-c261-4de6-a421-184d3200828a",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "b6f2164c-6801-4a53-b311-cf616870d934",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "b763116e-9dff-4cd0-8f19-2a7296486447",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "bb38b8ea-4190-4e26-bf1b-9cb9b9753026",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "eaadd749-cb30-45df-946b-bff0cb0aeb07",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "f121dd6c-65d3-4605-8582-b48c014204ea",
+      "net": "/SD10"
+    },
+    {
+      "uuid": "febf1745-6a12-4aec-b44b-f3765d5efad1",
+      "net": "/SD10"
+    }
+  ],
+  "In1_tracks_by_net": {
+    "+3.3V": {
+      "segments": 9,
+      "length_mm": 5.571276355538924
+    },
+    "/A3": {
+      "segments": 29,
+      "length_mm": 24.140865786510144
+    },
+    "/A16": {
+      "segments": 2,
+      "length_mm": 6.905681715136247
+    },
+    "/A15": {
+      "segments": 29,
+      "length_mm": 9.277802532100955
+    },
+    "/A14": {
+      "segments": 31,
+      "length_mm": 20.409757850057595
+    },
+    "/A13": {
+      "segments": 17,
+      "length_mm": 15.611170016873054
+    },
+    "/A7": {
+      "segments": 18,
+      "length_mm": 9.231370849898475
+    },
+    "/A5": {
+      "segments": 44,
+      "length_mm": 15.704182471581534
+    },
+    "/TCK": {
+      "segments": 22,
+      "length_mm": 19.430003589374987
+    },
+    "/SD11": {
+      "segments": 13,
+      "length_mm": 9.764951225814858
+    },
+    "/PI_RD": {
+      "segments": 12,
+      "length_mm": 5.404990984313416
+    },
+    "/TDO": {
+      "segments": 13,
+      "length_mm": 11.401980515339464
+    },
+    "/SD1": {
+      "segments": 7,
+      "length_mm": 4.310660171779821
+    },
+    "/SD10": {
+      "segments": 30,
+      "length_mm": 17.292218596975157
+    }
+  },
+  "In1_non_GND_zones": [],
+  "layer_plan_OK": true,
+  "project_rules_and_netclasses_comparison": {
+    "board/design_settings/rules": {
+      "equal_to_baseline": true,
+      "baseline": {
+        "allow_blind_buried_vias": false,
+        "allow_microvias": false,
+        "max_error": 0.005,
+        "min_clearance": 0.0,
+        "min_connection": 0.0,
+        "min_copper_edge_clearance": 0.3,
+        "min_groove_width": 0.0,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.1,
+        "min_resolved_spokes": 2,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.08,
+        "min_through_hole_diameter": 0.3,
+        "min_track_width": 0.127,
+        "min_via_annular_width": 0.05,
+        "min_via_diameter": 0.6,
+        "solder_mask_to_copper_clearance": 0.0,
+        "use_height_for_length_calcs": true
+      },
+      "final": {
+        "allow_blind_buried_vias": false,
+        "allow_microvias": false,
+        "max_error": 0.005,
+        "min_clearance": 0.0,
+        "min_connection": 0.0,
+        "min_copper_edge_clearance": 0.3,
+        "min_groove_width": 0.0,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.1,
+        "min_resolved_spokes": 2,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.08,
+        "min_through_hole_diameter": 0.3,
+        "min_track_width": 0.127,
+        "min_via_annular_width": 0.05,
+        "min_via_diameter": 0.6,
+        "solder_mask_to_copper_clearance": 0.0,
+        "use_height_for_length_calcs": true
+      }
+    },
+    "board/design_settings/rule_severities": {
+      "equal_to_baseline": true,
+      "baseline": {
+        "annular_width": "error",
+        "clearance": "error",
+        "connection_width": "warning",
+        "copper_edge_clearance": "error",
+        "copper_sliver": "warning",
+        "courtyards_overlap": "error",
+        "creepage": "error",
+        "diff_pair_gap_out_of_range": "error",
+        "diff_pair_uncoupled_length_too_long": "error",
+        "drill_out_of_range": "error",
+        "duplicate_footprints": "warning",
+        "extra_footprint": "warning",
+        "footprint": "error",
+        "footprint_filters_mismatch": "ignore",
+        "footprint_symbol_mismatch": "warning",
+        "footprint_type_mismatch": "error",
+        "hole_clearance": "error",
+        "hole_near_hole": "error",
+        "hole_to_hole": "error",
+        "holes_co_located": "warning",
+        "invalid_outline": "error",
+        "isolated_copper": "warning",
+        "item_on_disabled_layer": "error",
+        "items_not_allowed": "error",
+        "length_out_of_range": "error",
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "warning",
+        "malformed_courtyard": "error",
+        "microvia_drill_out_of_range": "error",
+        "mirrored_text_on_front_layer": "warning",
+        "missing_courtyard": "ignore",
+        "missing_footprint": "warning",
+        "net_conflict": "warning",
+        "nonmirrored_text_on_back_layer": "warning",
+        "npth_inside_courtyard": "ignore",
+        "padstack": "error",
+        "pth_inside_courtyard": "ignore",
+        "shorting_items": "error",
+        "silk_edge_clearance": "warning",
+        "silk_over_copper": "warning",
+        "silk_overlap": "warning",
+        "skew_out_of_range": "error",
+        "solder_mask_bridge": "error",
+        "starved_thermal": "error",
+        "text_height": "warning",
+        "text_on_edge_cuts": "error",
+        "text_thickness": "warning",
+        "through_hole_pad_without_hole": "error",
+        "too_many_vias": "error",
+        "track_angle": "error",
+        "track_dangling": "warning",
+        "track_segment_length": "error",
+        "track_width": "error",
+        "tracks_crossing": "error",
+        "unconnected_items": "error",
+        "unresolved_variable": "error",
+        "via_dangling": "warning",
+        "zones_intersect": "error"
+      },
+      "final": {
+        "annular_width": "error",
+        "clearance": "error",
+        "connection_width": "warning",
+        "copper_edge_clearance": "error",
+        "copper_sliver": "warning",
+        "courtyards_overlap": "error",
+        "creepage": "error",
+        "diff_pair_gap_out_of_range": "error",
+        "diff_pair_uncoupled_length_too_long": "error",
+        "drill_out_of_range": "error",
+        "duplicate_footprints": "warning",
+        "extra_footprint": "warning",
+        "footprint": "error",
+        "footprint_filters_mismatch": "ignore",
+        "footprint_symbol_mismatch": "warning",
+        "footprint_type_mismatch": "error",
+        "hole_clearance": "error",
+        "hole_near_hole": "error",
+        "hole_to_hole": "error",
+        "holes_co_located": "warning",
+        "invalid_outline": "error",
+        "isolated_copper": "warning",
+        "item_on_disabled_layer": "error",
+        "items_not_allowed": "error",
+        "length_out_of_range": "error",
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "warning",
+        "malformed_courtyard": "error",
+        "microvia_drill_out_of_range": "error",
+        "mirrored_text_on_front_layer": "warning",
+        "missing_courtyard": "ignore",
+        "missing_footprint": "warning",
+        "net_conflict": "warning",
+        "nonmirrored_text_on_back_layer": "warning",
+        "npth_inside_courtyard": "ignore",
+        "padstack": "error",
+        "pth_inside_courtyard": "ignore",
+        "shorting_items": "error",
+        "silk_edge_clearance": "warning",
+        "silk_over_copper": "warning",
+        "silk_overlap": "warning",
+        "skew_out_of_range": "error",
+        "solder_mask_bridge": "error",
+        "starved_thermal": "error",
+        "text_height": "warning",
+        "text_on_edge_cuts": "error",
+        "text_thickness": "warning",
+        "through_hole_pad_without_hole": "error",
+        "too_many_vias": "error",
+        "track_angle": "error",
+        "track_dangling": "warning",
+        "track_segment_length": "error",
+        "track_width": "error",
+        "tracks_crossing": "error",
+        "unconnected_items": "error",
+        "unresolved_variable": "error",
+        "via_dangling": "warning",
+        "zones_intersect": "error"
+      }
+    },
+    "board/design_settings/drc_exclusions": {
+      "equal_to_baseline": true,
+      "baseline": [],
+      "final": []
+    },
+    "net_settings/classes": {
+      "equal_to_baseline": true,
+      "baseline": [
+        {
+          "bus_width": 12,
+          "clearance": 0.18,
+          "diff_pair_gap": 0.25,
+          "diff_pair_via_gap": 0.25,
+          "diff_pair_width": 0.2,
+          "line_style": 0,
+          "microvia_diameter": 0.3,
+          "microvia_drill": 0.1,
+          "name": "Default",
+          "pcb_color": "rgba(0, 0, 0, 0.000)",
+          "priority": 2147483647,
+          "schematic_color": "rgba(0, 0, 0, 0.000)",
+          "track_width": 0.18,
+          "via_diameter": 0.6,
+          "via_drill": 0.4,
+          "wire_width": 6
+        },
+        {
+          "bus_width": 12,
+          "clearance": 0.2,
+          "diff_pair_gap": 0.25,
+          "diff_pair_via_gap": 0.25,
+          "diff_pair_width": 0.2,
+          "line_style": 0,
+          "microvia_diameter": 0.3,
+          "microvia_drill": 0.1,
+          "name": "Mid",
+          "pcb_color": "rgba(0, 0, 0, 0.000)",
+          "priority": 0,
+          "schematic_color": "rgba(0, 0, 0, 0.000)",
+          "track_width": 0.25,
+          "via_diameter": 0.8,
+          "via_drill": 0.4,
+          "wire_width": 6
+        },
+        {
+          "bus_width": 12,
+          "clearance": 0.2,
+          "diff_pair_gap": 0.25,
+          "diff_pair_via_gap": 0.25,
+          "diff_pair_width": 0.2,
+          "line_style": 0,
+          "microvia_diameter": 0.3,
+          "microvia_drill": 0.1,
+          "name": "Power",
+          "pcb_color": "rgba(0, 0, 0, 0.000)",
+          "priority": 1,
+          "schematic_color": "rgba(0, 0, 0, 0.000)",
+          "track_width": 0.25,
+          "via_diameter": 0.8,
+          "via_drill": 0.4,
+          "wire_width": 6
+        }
+      ],
+      "final": [
+        {
+          "bus_width": 12,
+          "clearance": 0.18,
+          "diff_pair_gap": 0.25,
+          "diff_pair_via_gap": 0.25,
+          "diff_pair_width": 0.2,
+          "line_style": 0,
+          "microvia_diameter": 0.3,
+          "microvia_drill": 0.1,
+          "name": "Default",
+          "pcb_color": "rgba(0, 0, 0, 0.000)",
+          "priority": 2147483647,
+          "schematic_color": "rgba(0, 0, 0, 0.000)",
+          "track_width": 0.18,
+          "via_diameter": 0.6,
+          "via_drill": 0.4,
+          "wire_width": 6
+        },
+        {
+          "bus_width": 12,
+          "clearance": 0.2,
+          "diff_pair_gap": 0.25,
+          "diff_pair_via_gap": 0.25,
+          "diff_pair_width": 0.2,
+          "line_style": 0,
+          "microvia_diameter": 0.3,
+          "microvia_drill": 0.1,
+          "name": "Mid",
+          "pcb_color": "rgba(0, 0, 0, 0.000)",
+          "priority": 0,
+          "schematic_color": "rgba(0, 0, 0, 0.000)",
+          "track_width": 0.25,
+          "via_diameter": 0.8,
+          "via_drill": 0.4,
+          "wire_width": 6
+        },
+        {
+          "bus_width": 12,
+          "clearance": 0.2,
+          "diff_pair_gap": 0.25,
+          "diff_pair_via_gap": 0.25,
+          "diff_pair_width": 0.2,
+          "line_style": 0,
+          "microvia_diameter": 0.3,
+          "microvia_drill": 0.1,
+          "name": "Power",
+          "pcb_color": "rgba(0, 0, 0, 0.000)",
+          "priority": 1,
+          "schematic_color": "rgba(0, 0, 0, 0.000)",
+          "track_width": 0.25,
+          "via_diameter": 0.8,
+          "via_drill": 0.4,
+          "wire_width": 6
+        }
+      ]
+    },
+    "net_settings/netclass_assignments": {
+      "equal_to_baseline": true,
+      "baseline": null,
+      "final": null
+    },
+    "net_settings/netclass_patterns": {
+      "equal_to_baseline": true,
+      "baseline": [
+        {
+          "netclass": "Power",
+          "pattern": "+5V"
+        },
+        {
+          "netclass": "Power",
+          "pattern": "GND"
+        }
+      ],
+      "final": [
+        {
+          "netclass": "Power",
+          "pattern": "+5V"
+        },
+        {
+          "netclass": "Power",
+          "pattern": "GND"
+        }
+      ]
+    },
+    "erc/erc_exclusions": {
+      "equal_to_baseline": true,
+      "baseline": [],
+      "final": []
+    },
+    "erc/rule_severities": {
+      "equal_to_baseline": true,
+      "baseline": {
+        "bus_definition_conflict": "error",
+        "bus_entry_needed": "error",
+        "bus_to_bus_conflict": "error",
+        "bus_to_net_conflict": "error",
+        "conflicting_netclasses": "error",
+        "different_unit_footprint": "error",
+        "different_unit_net": "error",
+        "duplicate_reference": "error",
+        "duplicate_sheet_names": "error",
+        "endpoint_off_grid": "warning",
+        "extra_units": "error",
+        "global_label_dangling": "warning",
+        "hier_label_mismatch": "error",
+        "label_dangling": "error",
+        "lib_symbol_issues": "warning",
+        "missing_bidi_pin": "warning",
+        "missing_input_pin": "warning",
+        "missing_power_pin": "error",
+        "missing_unit": "warning",
+        "multiple_net_names": "warning",
+        "net_not_bus_member": "warning",
+        "no_connect_connected": "warning",
+        "no_connect_dangling": "warning",
+        "pin_not_connected": "error",
+        "pin_not_driven": "error",
+        "pin_to_pin": "warning",
+        "power_pin_not_driven": "error",
+        "similar_labels": "warning",
+        "simulation_model_issue": "error",
+        "unannotated": "error",
+        "unit_value_mismatch": "error",
+        "unresolved_variable": "error",
+        "wire_dangling": "error"
+      },
+      "final": {
+        "bus_definition_conflict": "error",
+        "bus_entry_needed": "error",
+        "bus_to_bus_conflict": "error",
+        "bus_to_net_conflict": "error",
+        "conflicting_netclasses": "error",
+        "different_unit_footprint": "error",
+        "different_unit_net": "error",
+        "duplicate_reference": "error",
+        "duplicate_sheet_names": "error",
+        "endpoint_off_grid": "warning",
+        "extra_units": "error",
+        "global_label_dangling": "warning",
+        "hier_label_mismatch": "error",
+        "label_dangling": "error",
+        "lib_symbol_issues": "warning",
+        "missing_bidi_pin": "warning",
+        "missing_input_pin": "warning",
+        "missing_power_pin": "error",
+        "missing_unit": "warning",
+        "multiple_net_names": "warning",
+        "net_not_bus_member": "warning",
+        "no_connect_connected": "warning",
+        "no_connect_dangling": "warning",
+        "pin_not_connected": "error",
+        "pin_not_driven": "error",
+        "pin_to_pin": "warning",
+        "power_pin_not_driven": "error",
+        "similar_labels": "warning",
+        "simulation_model_issue": "error",
+        "unannotated": "error",
+        "unit_value_mismatch": "error",
+        "unresolved_variable": "error",
+        "wire_dangling": "error"
+      }
+    },
+    "erc/pin_map": {
+      "equal_to_baseline": true,
+      "baseline": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          2,
+          0,
+          0,
+          1,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "final": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          2,
+          0,
+          0,
+          1,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ]
+    }
+  },
+  "project_rules_and_netclasses_unchanged": true,
+  "no_DRC_or_ERC_exclusions": true,
+  "In1_GND_filled_regions": [
+    {
+      "uuid": "8bd8b943-316e-4868-b250-f53bc42b44fd",
+      "connected_copper_regions": 4,
+      "filled_area_mm2": 2056.4906460132124
+    }
+  ],
+  "In1_GND_fill_contiguous": false,
+  "In1_GND_filled_area_mm2": 2056.4906460132124,
+  "PCB_outline_area_mm2": 2830.6395,
+  "In1_GND_area_percent_of_PCB_outline": 72.65109689924175,
+  "In1_GND_regions_electrically_connected": true,
+  "In1_GND_physical_connection_report": {
+    "PASS": true,
+    "method": "Separate filled polygons; native direct pad/track contacts plus explicit copper witness points, with via/PTH points on annular copper. Shared zone UUID or GND net name alone never creates a graph edge.",
+    "in1_region_count": 4,
+    "in1_total_GND_area_mm2": 2056.4906460132124,
+    "main_region_area_mm2": 2036.0690544825466,
+    "main_region_share_of_In1_GND_percent": 99.0069689074319,
+    "main_plane_is_dominant": true,
+    "all_in1_regions_connected_to_main": true,
+    "CPU_ground_reference_connections": [
+      {
+        "reference": "J1.16",
+        "connected_to_main_plane": true
+      },
+      {
+        "reference": "J1.53",
+        "connected_to_main_plane": true
+      }
+    ],
+    "regions": [
+      {
+        "kind": "filled_GND_region",
+        "zone_uuid": "8bd8b943-316e-4868-b250-f53bc42b44fd",
+        "layer": "In1.Cu",
+        "polygon_index": 0,
+        "area_mm2": 9.37935425818,
+        "is_main_plane": false,
+        "connected_to_main_plane": true,
+        "witness_path": {
+          "nodes": [
+            {
+              "kind": "filled_GND_region",
+              "zone_uuid": "8bd8b943-316e-4868-b250-f53bc42b44fd",
+              "layer": "In1.Cu",
+              "polygon_index": 0,
+              "area_mm2": 9.37935425818
+            },
+            {
+              "kind": "via",
+              "uuid": "83a9e89b-cbf1-4597-91e0-351dcc281d16",
+              "position_mm": [
+                194.7,
+                121.85
+              ]
+            },
+            {
+              "kind": "track",
+              "uuid": "5851c6c9-8cc4-4837-944b-21bfabf270a2",
+              "layer": "In2.Cu",
+              "start_mm": [
+                194.7,
+                121.85
+              ],
+              "end_mm": [
+                194.45,
+                121.6
+              ]
+            },
+            {
+              "kind": "track",
+              "uuid": "d5e7136a-7312-413f-a87c-6b8132475e9d",
+              "layer": "In2.Cu",
+              "start_mm": [
+                194.4,
+                121.45
+              ],
+              "end_mm": [
+                193.0,
+                120.05
+              ]
+            },
+            {
+              "kind": "track",
+              "uuid": "2bdba327-a6e3-4e33-9f3c-601b754203da",
+              "layer": "In2.Cu",
+              "start_mm": [
+                192.95,
+                120.05
+              ],
+              "end_mm": [
+                191.3,
+                121.7
+              ]
+            },
+            {
+              "kind": "via",
+              "uuid": "8a9957b1-3afd-471a-8f84-0ead4eec6958",
+              "position_mm": [
+                191.3,
+                121.775
+              ]
+            },
+            {
+              "kind": "filled_GND_region",
+              "zone_uuid": "00000000-0000-0000-0000-000061008e0c",
+              "layer": "F.Cu",
+              "polygon_index": 6,
+              "area_mm2": 5.9779600048285
+            },
+            {
+              "kind": "via",
+              "uuid": "6c098d65-db6f-4ab8-a981-cdbd21e1ed02",
+              "position_mm": [
+                187.8,
+                121.0
+              ]
+            },
+            {
+              "kind": "filled_GND_region",
+              "zone_uuid": "8bd8b943-316e-4868-b250-f53bc42b44fd",
+              "layer": "In1.Cu",
+              "polygon_index": 3,
+              "area_mm2": 2036.0690544825466
+            }
+          ],
+          "edges": [
+            {
+              "kind": "copper_point_inside_filled_region",
+              "layer": "In1.Cu",
+              "point_mm": [
+                194.95,
+                121.85
+              ]
+            },
+            {
+              "kind": "native_direct_copper_contact"
+            },
+            {
+              "kind": "native_direct_copper_contact"
+            },
+            {
+              "kind": "native_direct_copper_contact"
+            },
+            {
+              "kind": "native_direct_copper_contact"
+            },
+            {
+              "kind": "copper_point_inside_filled_region",
+              "layer": "F.Cu",
+              "point_mm": [
+                191.55,
+                121.775
+              ]
+            },
+            {
+              "kind": "copper_point_inside_filled_region",
+              "layer": "F.Cu",
+              "point_mm": [
+                188.05,
+                121.0
+              ]
+            },
+            {
+              "kind": "copper_point_inside_filled_region",
+              "layer": "In1.Cu",
+              "point_mm": [
+                188.05,
+                121.0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "kind": "filled_GND_region",
+        "zone_uuid": "8bd8b943-316e-4868-b250-f53bc42b44fd",
+        "layer": "In1.Cu",
+        "polygon_index": 1,
+        "area_mm2": 6.1451618898165,
+        "is_main_plane": false,
+        "connected_to_main_plane": true,
+        "witness_path": {
+          "nodes": [
+            {
+              "kind": "filled_GND_region",
+              "zone_uuid": "8bd8b943-316e-4868-b250-f53bc42b44fd",
+              "layer": "In1.Cu",
+              "polygon_index": 1,
+              "area_mm2": 6.1451618898165
+            },
+            {
+              "kind": "via",
+              "uuid": "8a9957b1-3afd-471a-8f84-0ead4eec6958",
+              "position_mm": [
+                191.3,
+                121.775
+              ]
+            },
+            {
+              "kind": "filled_GND_region",
+              "zone_uuid": "00000000-0000-0000-0000-000061008e0c",
+              "layer": "F.Cu",
+              "polygon_index": 6,
+              "area_mm2": 5.9779600048285
+            },
+            {
+              "kind": "via",
+              "uuid": "6c098d65-db6f-4ab8-a981-cdbd21e1ed02",
+              "position_mm": [
+                187.8,
+                121.0
+              ]
+            },
+            {
+              "kind": "filled_GND_region",
+              "zone_uuid": "8bd8b943-316e-4868-b250-f53bc42b44fd",
+              "layer": "In1.Cu",
+              "polygon_index": 3,
+              "area_mm2": 2036.0690544825466
+            }
+          ],
+          "edges": [
+            {
+              "kind": "copper_point_inside_filled_region",
+              "layer": "In1.Cu",
+              "point_mm": [
+                191.55,
+                121.775
+              ]
+            },
+            {
+              "kind": "copper_point_inside_filled_region",
+              "layer": "F.Cu",
+              "point_mm": [
+                191.55,
+                121.775
+              ]
+            },
+            {
+              "kind": "copper_point_inside_filled_region",
+              "layer": "F.Cu",
+              "point_mm": [
+                188.05,
+                121.0
+              ]
+            },
+            {
+              "kind": "copper_point_inside_filled_region",
+              "layer": "In1.Cu",
+              "point_mm": [
+                188.05,
+                121.0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "kind": "filled_GND_region",
+        "zone_uuid": "8bd8b943-316e-4868-b250-f53bc42b44fd",
+        "layer": "In1.Cu",
+        "polygon_index": 2,
+        "area_mm2": 4.8970753826695,
+        "is_main_plane": false,
+        "connected_to_main_plane": true,
+        "witness_path": {
+          "nodes": [
+            {
+              "kind": "filled_GND_region",
+              "zone_uuid": "8bd8b943-316e-4868-b250-f53bc42b44fd",
+              "layer": "In1.Cu",
+              "polygon_index": 2,
+              "area_mm2": 4.8970753826695
+            },
+            {
+              "kind": "via",
+              "uuid": "ac3e46b5-cce0-4fd8-84d6-99c58421dcf9",
+              "position_mm": [
+                200.675,
+                109.075
+              ]
+            },
+            {
+              "kind": "filled_GND_region",
+              "zone_uuid": "00000000-0000-0000-0000-000061008e0c",
+              "layer": "F.Cu",
+              "polygon_index": 14,
+              "area_mm2": 43.8444072673005
+            },
+            {
+              "kind": "via",
+              "uuid": "2e42a92b-4fd8-4ea5-b194-3479435ad78c",
+              "position_mm": [
+                205.9,
+                103.675
+              ]
+            },
+            {
+              "kind": "filled_GND_region",
+              "zone_uuid": "8bd8b943-316e-4868-b250-f53bc42b44fd",
+              "layer": "In1.Cu",
+              "polygon_index": 3,
+              "area_mm2": 2036.0690544825466
+            }
+          ],
+          "edges": [
+            {
+              "kind": "copper_point_inside_filled_region",
+              "layer": "In1.Cu",
+              "point_mm": [
+                200.925,
+                109.075
+              ]
+            },
+            {
+              "kind": "copper_point_inside_filled_region",
+              "layer": "F.Cu",
+              "point_mm": [
+                200.925,
+                109.075
+              ]
+            },
+            {
+              "kind": "copper_point_inside_filled_region",
+              "layer": "F.Cu",
+              "point_mm": [
+                206.15,
+                103.675
+              ]
+            },
+            {
+              "kind": "copper_point_inside_filled_region",
+              "layer": "In1.Cu",
+              "point_mm": [
+                206.15,
+                103.675
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "kind": "filled_GND_region",
+        "zone_uuid": "8bd8b943-316e-4868-b250-f53bc42b44fd",
+        "layer": "In1.Cu",
+        "polygon_index": 3,
+        "area_mm2": 2036.0690544825466,
+        "is_main_plane": true,
+        "connected_to_main_plane": true,
+        "witness_path": {
+          "nodes": [
+            {
+              "kind": "filled_GND_region",
+              "zone_uuid": "8bd8b943-316e-4868-b250-f53bc42b44fd",
+              "layer": "In1.Cu",
+              "polygon_index": 3,
+              "area_mm2": 2036.0690544825466
+            }
+          ],
+          "edges": []
+        }
+      }
+    ]
+  },
+  "audit_scope": "Native PCB connectivity, DRC/ERC, schematic parity, connector geometry, stackup and unchanged design rules; not a hardware or firmware functional test.",
+  "inherited_firmware_UCF_pin_mismatches": [
+    {
+      "firmware_signal": "M68K_A<14>",
+      "cpld_pin": 13,
+      "expected_net": "/A14",
+      "actual_net": "/A13",
+      "match": false
+    },
+    {
+      "firmware_signal": "M68K_A<13>",
+      "cpld_pin": 12,
+      "expected_net": "/A13",
+      "actual_net": "/A14",
+      "match": false
+    }
+  ],
+  "inherited_firmware_note": "The circuit and CPLD pin assignment were preserved. Existing UCF discrepancies are reported separately and are not introduced by the connector geometry revision; no JED was generated."
+}

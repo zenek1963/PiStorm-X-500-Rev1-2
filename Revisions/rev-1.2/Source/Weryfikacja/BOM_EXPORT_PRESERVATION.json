@@ -1,0 +1,40 @@
+{
+  "sheets": [
+    {
+      "sheet": "Zamówienie",
+      "expected_changed_cells": 8,
+      "unexpected_changes": [],
+      "features_unchanged": {
+        "name": true,
+        "formulas": true,
+        "merges": true,
+        "panes": true,
+        "validations": true,
+        "cols": true,
+        "rows": true,
+        "links": true,
+        "table_count": true
+      }
+    },
+    {
+      "sheet": "Dobór części",
+      "expected_changed_cells": 21,
+      "unexpected_changes": [],
+      "features_unchanged": {
+        "name": true,
+        "formulas": true,
+        "merges": true,
+        "panes": true,
+        "validations": true,
+        "cols": true,
+        "rows": true,
+        "links": true,
+        "table_count": true
+      }
+    }
+  ],
+  "formula_errors": 0,
+  "all_expected_changed_cells": 29,
+  "copper_layers": 4,
+  "xlsx_sha256": "296ec44febc5492989ed043c8c939335b5c69ca993fbdbe70145c83c799ec93e"
+}

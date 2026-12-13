@@ -1,0 +1,32 @@
+PISTORM X500 BETA REV.1.2 — AMS1117 — UKŁAD ZŁĄCZY ALFA/B
+
+PCB tej rewizji ma 4 warstwy miedzi i grubość nominalną 1,6 mm.
+Wymiary: 82,550 × 34,290 mm. In1.Cu: główna płaszczyzna GND
+oraz lokalne ścieżki sygnałowe i zasilania. F.Cu, In2.Cu i B.Cu
+prowadzą pozostałe połączenia. Zamawiaj komplet 4 warstw.
+
+Arkusz XLSX zachowuje dwa arkusze, ilości i formuły poprzedniej rewizji.
+Podaj liczbę PCB w żółtym polu. Dodatkowe sztuki wpisuj osobno w kolumnie
+„Zapas / dodatki”. U2: 1 szt. AMS1117-3.3 na PCB z własnego zapasu;
+zakup domyślnie 0 szt. J3 i J4 nadal opcjonalne, domyślnie nieobsadzone.
+
+J2 w tej wersji: listwa męska 2×20, raster 2,54 mm, THT, szpilki od spodu.
+DIP64 oraz GPIO mają układ padów ALFA / PiStorm B. Wysokość montażu J1
+i długość styków J2 dobierz wspólnie do gniazd adaptera. Oba złącza muszą
+dać się wsunąć jednocześnie. Nie narzucono konkretnego MPN ani wysokości J2.
+J1 pozostaje zestawem 64 styków precyzyjnych lub dwóch otwartych rzędów 1×32.
+
+CSV „BOM_1PCB” opisuje podstawową obsadę jednej płytki.
+„BOM_JLCPCB_SMT_REV1_2.csv” obejmuje wyłącznie części SMD. Ich wartości,
+oznaczenia i ilości zachowano z REV.1.1. J1/J2 i opcjonalne J3/J4 są THT
+i nie należą do zamówienia montażu SMT. Puste identyfikatory części pozostały
+puste; nie dopisano niezweryfikowanych zamienników ani kodów katalogowych.
+
+Weryfikacja XLSX: zachowano formuły, oba arkusze, scalania, szerokości,
+wysokości wierszy, zamrożenia, walidacje, hiperłącza i tabele. Przeliczenia
+sprawdzono dla 1, 5, 0 i pustej liczby PCB oraz dodatkowych 3 szt. U2.
+Stan zapisany: 1 PCB, dodatki 0, zakup U2 0. Podglądy i skan błędów formuł
+sprawdzono po aktualizacji.
+
+Źródła firmware pozostają oddzielnym etapem. Geometria złączy ALFA/B
+nie oznacza zgodności wsadu ALFA z elektroniką X500 Beta.

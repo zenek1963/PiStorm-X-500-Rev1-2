@@ -1,0 +1,14 @@
+PISTORM X 500 REV.1.2 — PODGLĄD 3D
+
+Plik *_3D_ONLY.kicad_pcb jest kopią do prezentacji.
+Geometria, ścieżki, pady, opisówka, rozmieszczenie i transformacje modeli
+oraz fizyczne grubości warstw są identyczne z końcowym plikiem produkcyjnym.
+Kopia zmienia wyłącznie ścieżki do modeli, kolor maski na czarny
+i wykończenie miedzi na ENIG w celu prezentacji.
+Pliki produkcyjne znajdują się w katalogu KiCad; ten katalog służy podglądowi.
+Modele są wskazane przez ścieżki względne do ../../KiCad/models.
+
+Pokazano 17 modeli części, w tym AMS1117 SOT-223 i GPIO ze szpilkami od spodu.
+J1/J2 mają modele poglądowe złączy; wysokości wymagają doboru
+do rzeczywistych podstawek, aby moduł osiadał na wspólnej wysokości.
+J3, J4, JP2 oraz sprzęt montażowy H1/H2 są pokazane jako nieobsadzone.

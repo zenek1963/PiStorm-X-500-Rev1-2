@@ -1,0 +1,114 @@
+{
+  "source_pcb_sha256": "af32146fcc81a5ff5461cff81ac95b5171c9298038e5c89ff9934aa33a2c7194",
+  "result_pcb_sha256": "6caed1166cce2d4c0650736b181168502fae1aa043860823602047ee0a8cf7b7",
+  "all_pin_connection_groups_preserved": true,
+  "unused_BERR_old_net": "/_BERR",
+  "unused_BERR_new_net": "unconnected-(J1-BERR-Pad22)",
+  "J2_new_footprint": "PiStormX500_Local:J2_GPIO_2x20_P2.54mm_ALFA_Pins_Underside",
+  "silkscreen_moves": [
+    {
+      "text": "J4",
+      "layer": "B.Silkscreen",
+      "from": [
+        167.65,
+        92.575
+      ],
+      "to": [
+        167.65,
+        93.2
+      ]
+    },
+    {
+      "text": "J2",
+      "layer": "B.Silkscreen",
+      "from": [
+        225.0,
+        91.54
+      ],
+      "to": [
+        225.0,
+        99.0
+      ]
+    },
+    {
+      "text": "H2",
+      "layer": "B.Silkscreen",
+      "from": [
+        174.17,
+        92.84
+      ],
+      "to": [
+        174.17,
+        98.8
+      ]
+    },
+    {
+      "text": "H1",
+      "layer": "B.Silkscreen",
+      "from": [
+        232.17,
+        92.84
+      ],
+      "to": [
+        232.17,
+        98.8
+      ]
+    },
+    {
+      "text": "J2",
+      "layer": "F.Silkscreen",
+      "from": [
+        180.0,
+        91.29
+      ],
+      "to": [
+        180,
+        99.0
+      ]
+    },
+    {
+      "text": "H1",
+      "layer": "F.Silkscreen",
+      "from": [
+        233.9,
+        91.64
+      ],
+      "to": [
+        232.17,
+        98.8
+      ]
+    },
+    {
+      "text": "H2",
+      "layer": "F.Silkscreen",
+      "from": [
+        174.17,
+        91.64
+      ],
+      "to": [
+        174.17,
+        98.8
+      ]
+    },
+    {
+      "text": "J4",
+      "layer": "F.Silkscreen",
+      "from": [
+        167.2,
+        92.875
+      ],
+      "to": [
+        167.2,
+        93.2
+      ]
+    }
+  ],
+  "SRAM_legend_correction": {
+    "old": "CY62167ELL",
+    "new": "CY62177ESL",
+    "actual_BOM_and_schematic_MPN": "CY62177ESL-55ZXI"
+  },
+  "J1_library_pad_sizes_synchronized_to_final_PCB": true,
+  "local_footprints": 22,
+  "scope": "Revision, silkscreen text positions, SRAM legend aligned to existing BOM, honest NC singleton net name, J2 footprint identifier, J1 library pad sizes and local model library references. No circuit or routing changes."
+}

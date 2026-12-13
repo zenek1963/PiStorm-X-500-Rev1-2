@@ -1,0 +1,76 @@
+{
+  "copper_layers": 4,
+  "thickness_mm": 1.6,
+  "width_mm": 82.55,
+  "height_mm": 34.29,
+  "footprints": 22,
+  "track_segments": 4125,
+  "through_vias": 204,
+  "PTH_holes": 315,
+  "NPTH_holes": 2,
+  "track_layers": {
+    "F.Cu": 1112,
+    "In1.Cu": 276,
+    "In2.Cu": 1768,
+    "B.Cu": 969
+  },
+  "minimum_PTH_annular_ring_mm": 0.15,
+  "In1_signal_and_power_routes_by_net": {
+    "+3.3V": {
+      "segments": 9,
+      "length_mm": 5.5713
+    },
+    "/A13": {
+      "segments": 17,
+      "length_mm": 15.6112
+    },
+    "/A14": {
+      "segments": 31,
+      "length_mm": 20.4098
+    },
+    "/A15": {
+      "segments": 29,
+      "length_mm": 9.2778
+    },
+    "/A16": {
+      "segments": 2,
+      "length_mm": 6.9057
+    },
+    "/A3": {
+      "segments": 29,
+      "length_mm": 24.1409
+    },
+    "/A5": {
+      "segments": 44,
+      "length_mm": 15.7042
+    },
+    "/A7": {
+      "segments": 18,
+      "length_mm": 9.2314
+    },
+    "/PI_RD": {
+      "segments": 12,
+      "length_mm": 5.405
+    },
+    "/SD1": {
+      "segments": 7,
+      "length_mm": 4.3107
+    },
+    "/SD10": {
+      "segments": 30,
+      "length_mm": 17.2922
+    },
+    "/SD11": {
+      "segments": 13,
+      "length_mm": 9.765
+    },
+    "/TCK": {
+      "segments": 22,
+      "length_mm": 19.43
+    },
+    "/TDO": {
+      "segments": 13,
+      "length_mm": 11.402
+    }
+  }
+}

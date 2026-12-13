@@ -1,0 +1,230 @@
+{
+  "footprint_library": "PiStormX500_Local",
+  "footprints": [
+    {
+      "reference": "C4",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C4_C_0805_2012Metric",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "J2",
+      "original_id": "Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical",
+      "local_id": "PiStormX500_Local:J2_PinSocket_2x20_P2.54mm_Vertical",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "J3",
+      "original_id": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+      "local_id": "PiStormX500_Local:J3_PinHeader_1x06_P2.54mm_Vertical",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "H2",
+      "original_id": "MountingHole:MountingHole_2.5mm",
+      "local_id": "PiStormX500_Local:H2_MountingHole_2.5mm",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "H1",
+      "original_id": "MountingHole:MountingHole_2.5mm",
+      "local_id": "PiStormX500_Local:H1_MountingHole_2.5mm",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "J1",
+      "original_id": "Sassa:DIP-64_W22.86mm_BigPads1.4",
+      "local_id": "PiStormX500_Local:J1_DIP-64_W22.86mm_BigPads1.4",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "C3",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C3_C_0805_2012Metric",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "C7",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C7_C_0805_2012Metric",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "C8",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C8_C_0805_2012Metric",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "C6",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C6_C_0805_2012Metric",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "FID1",
+      "original_id": "Sassa:PIC_PistormX_43x10mm",
+      "local_id": "PiStormX500_Local:FID1_PIC_PistormX_43x10mm",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "C9",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C9_C_0805_2012Metric",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "J4",
+      "original_id": "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical",
+      "local_id": "PiStormX500_Local:J4_PinHeader_1x01_P2.54mm_Vertical",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "C10",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C10_C_0805_2012Metric",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "U4",
+      "original_id": "Package_SO:TSOP-I-48_18.4x12mm_P0.5mm",
+      "local_id": "PiStormX500_Local:U4_TSOP-I-48_18.4x12mm_P0.5mm",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "C5",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C5_C_0805_2012Metric",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "R1",
+      "original_id": "Resistor_SMD:R_0805_2012Metric",
+      "local_id": "PiStormX500_Local:R1_R_0805_2012Metric",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "U1",
+      "original_id": "Package_QFP:TQFP-100_14x14mm_P0.5mm",
+      "local_id": "PiStormX500_Local:U1_TQFP-100_14x14mm_P0.5mm",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "C1",
+      "original_id": "Capacitor_SMD:C_0805_2012Metric",
+      "local_id": "PiStormX500_Local:C1_C_0805_2012Metric",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "U2",
+      "original_id": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+      "local_id": "PiStormX500_Local:U2_SOT-223-3_TabPin2",
+      "origin": "KiCad 9 stock footprint; local visible references and pin-1 markings",
+      "sha256": "e769324bfe032d79a05c0a6ea59d105ad9c5a52be74df35b88ab9ac619a7d5dc"
+    },
+    {
+      "reference": "C2",
+      "original_id": "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A",
+      "local_id": "PiStormX500_Local:C2_CP_EIA-3216-18_Kemet-A",
+      "origin": "KiCad 9 stock footprint; polarized tantalum Case A, positive pad 1; local reference and polarity markings",
+      "sha256": "a3c8afb9a57d339edb91b30a4fe8ccfcfa5d55ac9ed80c253fea6a963f25c610"
+    },
+    {
+      "reference": "FID2",
+      "original_id": "Sassa:CC_BY_NC_SA_square_silkscreen",
+      "local_id": "PiStormX500_Local:FID2_CC_BY_NC_SA_square_silkscreen",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "R2",
+      "original_id": "Resistor_SMD:R_0805_2012Metric",
+      "local_id": "PiStormX500_Local:R2_R_0805_2012Metric",
+      "origin": "embedded project footprint"
+    },
+    {
+      "reference": "JP2",
+      "original_id": "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "local_id": "PiStormX500_Local:JP2_SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "origin": "embedded project footprint"
+    }
+  ],
+  "schematic_footprint_references_updated": [
+    "J1",
+    "U1",
+    "U2",
+    "C1",
+    "C2",
+    "R1",
+    "J3",
+    "J2",
+    "FID1",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "H2",
+    "H1",
+    "C7",
+    "C8",
+    "U4",
+    "FID2",
+    "R2",
+    "JP2",
+    "J4",
+    "C9",
+    "C10"
+  ],
+  "assembly_flags_modified": false,
+  "electrical_net_connectivity_modified": true,
+  "silkscreen_update": {
+    "visible_reference_labels": "All physical parts, connectors and mounting holes on their assembly sides",
+    "footprint_ids_preserved": false,
+    "schematic_file_changed": true,
+    "refreshed_references": [
+      "C1",
+      "C10",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "FID1",
+      "FID2",
+      "H1",
+      "H2",
+      "J1",
+      "J2",
+      "J3",
+      "J4",
+      "JP2",
+      "R1",
+      "R2",
+      "U1",
+      "U2",
+      "U4"
+    ],
+    "board_sha256": "c6c15c4b95557991dfd389639c0838172b29dceeea5ed15cdf1ec8f6db4368c6",
+    "changed_footprint_ids": [
+      "U2",
+      "C2"
+    ]
+  },
+  "power_revision": {
+    "revision": "BETA REV.1.1",
+    "date": "2026-11-25",
+    "regulator": "U2 AMS1117-3.3, SOT-223, tab pin 2 at +3.3V",
+    "removed_component": "U3",
+    "input_capacitor": "C1 10uF, 0805",
+    "output_capacitor": "C2 22uF / 10V conventional tantalum, case A3216-18, pin 1 positive",
+    "footprint_source": "PiStorm X500 Relocator BETA REV.1.2 local library",
+    "power_scope_audit": "pcb_power_scope_audit.json",
+    "active_obsolete_files_removed": [
+      "U2_SOT-23-5.kicad_mod",
+      "U3_SOT-23.kicad_mod",
+      "C2_C_0805_2012Metric.kicad_mod"
+    ]
+  }
+}

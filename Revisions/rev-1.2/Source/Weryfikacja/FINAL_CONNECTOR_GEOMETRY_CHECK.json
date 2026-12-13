@@ -1,0 +1,2486 @@
+{
+  "scope": "Exact XY numbered DIP64/GPIO pattern compatibility with ALFA and accepted Adapter2000 R03; the user confirmed owned PiStorm B uses the same common pattern.",
+  "sources": {
+    "new": {
+      "path": "output/MASTER_REV1_2/KiCad/PistormX500.kicad_pcb",
+      "sha256": "ed8e434c1003df6eab137f5cdb50d07e1bdd3429755a6b59c7cdf2395c182de2"
+    },
+    "alfa": {
+      "path": "/workspace/scratch/4ef0d624887b/pistorm_adapter2000_20261130/sources/PistormX/Alpha/Kicad/PistormX.kicad_pcb",
+      "sha256": "d5546f0532062a83b1d74b4a724d89130ee7a3b3929e389b59ac729256d0a7f6"
+    },
+    "latest": {
+      "path": "/workspace/scratch/4ef0d624887b/pistormx500_alfa_geometry_20261130/source_release/PistormX_500_REV1_1_AMS1117/KiCad/PistormX500.kicad_pcb",
+      "sha256": "3719d00cbad96908fb256a252aa5f540e7c4573f9a8ce7808c4abd74f64c46a3"
+    },
+    "adapter": {
+      "path": "/workspace/scratch/4ef0d624887b/pistorm_adapter2000_20261130/output/MASTER_R03/KiCad/PISTORM_ADAPTER2000_R03.kicad_pcb",
+      "sha256": "ba317d254c6fa12d46c5a770a8667dff7801d5cf909e0cdbfc805db743493fc5"
+    }
+  },
+  "top_view_coordinate_convention": "KiCad board coordinates; positive Y down",
+  "pin_count_checked": 104,
+  "pin_count_pass": 104,
+  "all_104_pins_match": true,
+  "max_position_error_alfa_mm": 0.0,
+  "max_position_error_adapter_mm": 2.842170943040401e-14,
+  "mapping_to_adapter": {
+    "rotation_degrees": 180,
+    "translation_mm": [
+      384.94,
+      201.75
+    ]
+  },
+  "board_bounds_mm": [
+    153.035,
+    92.075,
+    235.585,
+    126.365
+  ],
+  "board_outline_mm": [
+    [
+      235.585,
+      126.365
+    ],
+    [
+      153.035,
+      126.365
+    ],
+    [
+      153.035,
+      92.075
+    ],
+    [
+      235.585,
+      92.075
+    ]
+  ],
+  "module_outline_in_carrier_mm": [
+    [
+      149.355,
+      75.385
+    ],
+    [
+      231.905,
+      75.385
+    ],
+    [
+      231.905,
+      109.675
+    ],
+    [
+      149.355,
+      109.675
+    ]
+  ],
+  "module_entirely_inside_carrier_outline": true,
+  "minimum_outline_to_adapter_edge_mm": 5.385000000000005,
+  "mount_holes_mm": {
+    "H1": [
+      232.17,
+      95.25
+    ],
+    "H2": [
+      174.17,
+      95.25
+    ]
+  },
+  "mount_hole_pitch_mm": 58.0,
+  "mount_holes_target_pass": true,
+  "hardware_validation_limit": "XY fit only; actual socket/header insertion heights and underside component clearances are not established by this CAD pad/outline check.",
+  "pins": [
+    {
+      "connector": "J1",
+      "pin": "1",
+      "new_mm": [
+        154.94,
+        124.46
+      ],
+      "alfa_mm": [
+        154.94,
+        124.46
+      ],
+      "carrier_mm": [
+        230.0,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        230.0,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "2",
+      "new_mm": [
+        157.48,
+        124.46
+      ],
+      "alfa_mm": [
+        157.48,
+        124.46
+      ],
+      "carrier_mm": [
+        227.46,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        227.46,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "3",
+      "new_mm": [
+        160.02,
+        124.46
+      ],
+      "alfa_mm": [
+        160.02,
+        124.46
+      ],
+      "carrier_mm": [
+        224.92,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        224.92,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "4",
+      "new_mm": [
+        162.56,
+        124.46
+      ],
+      "alfa_mm": [
+        162.56,
+        124.46
+      ],
+      "carrier_mm": [
+        222.38,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        222.38,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "5",
+      "new_mm": [
+        165.1,
+        124.46
+      ],
+      "alfa_mm": [
+        165.1,
+        124.46
+      ],
+      "carrier_mm": [
+        219.84,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        219.84,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "6",
+      "new_mm": [
+        167.64,
+        124.46
+      ],
+      "alfa_mm": [
+        167.64,
+        124.46
+      ],
+      "carrier_mm": [
+        217.3,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        217.3,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "7",
+      "new_mm": [
+        170.18,
+        124.46
+      ],
+      "alfa_mm": [
+        170.18,
+        124.46
+      ],
+      "carrier_mm": [
+        214.76,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        214.76,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "8",
+      "new_mm": [
+        172.72,
+        124.46
+      ],
+      "alfa_mm": [
+        172.72,
+        124.46
+      ],
+      "carrier_mm": [
+        212.22,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        212.22,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "9",
+      "new_mm": [
+        175.26,
+        124.46
+      ],
+      "alfa_mm": [
+        175.26,
+        124.46
+      ],
+      "carrier_mm": [
+        209.68,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        209.68,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "10",
+      "new_mm": [
+        177.8,
+        124.46
+      ],
+      "alfa_mm": [
+        177.8,
+        124.46
+      ],
+      "carrier_mm": [
+        207.14,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        207.14,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "11",
+      "new_mm": [
+        180.34,
+        124.46
+      ],
+      "alfa_mm": [
+        180.34,
+        124.46
+      ],
+      "carrier_mm": [
+        204.6,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        204.6,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "12",
+      "new_mm": [
+        182.88,
+        124.46
+      ],
+      "alfa_mm": [
+        182.88,
+        124.46
+      ],
+      "carrier_mm": [
+        202.06,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        202.06,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "13",
+      "new_mm": [
+        185.42,
+        124.46
+      ],
+      "alfa_mm": [
+        185.42,
+        124.46
+      ],
+      "carrier_mm": [
+        199.52,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        199.52,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "14",
+      "new_mm": [
+        187.96,
+        124.46
+      ],
+      "alfa_mm": [
+        187.96,
+        124.46
+      ],
+      "carrier_mm": [
+        196.98,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        196.98,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "15",
+      "new_mm": [
+        190.5,
+        124.46
+      ],
+      "alfa_mm": [
+        190.5,
+        124.46
+      ],
+      "carrier_mm": [
+        194.44,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        194.44,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "16",
+      "new_mm": [
+        193.04,
+        124.46
+      ],
+      "alfa_mm": [
+        193.04,
+        124.46
+      ],
+      "carrier_mm": [
+        191.9,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        191.9,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "17",
+      "new_mm": [
+        195.58,
+        124.46
+      ],
+      "alfa_mm": [
+        195.58,
+        124.46
+      ],
+      "carrier_mm": [
+        189.36,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        189.35999999999999,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 2.842170943040401e-14,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "18",
+      "new_mm": [
+        198.12,
+        124.46
+      ],
+      "alfa_mm": [
+        198.12,
+        124.46
+      ],
+      "carrier_mm": [
+        186.82,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        186.82,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "19",
+      "new_mm": [
+        200.66,
+        124.46
+      ],
+      "alfa_mm": [
+        200.66,
+        124.46
+      ],
+      "carrier_mm": [
+        184.28,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        184.28,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "20",
+      "new_mm": [
+        203.2,
+        124.46
+      ],
+      "alfa_mm": [
+        203.2,
+        124.46
+      ],
+      "carrier_mm": [
+        181.74,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        181.74,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "21",
+      "new_mm": [
+        205.74,
+        124.46
+      ],
+      "alfa_mm": [
+        205.74,
+        124.46
+      ],
+      "carrier_mm": [
+        179.2,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        179.2,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "22",
+      "new_mm": [
+        208.28,
+        124.46
+      ],
+      "alfa_mm": [
+        208.28,
+        124.46
+      ],
+      "carrier_mm": [
+        176.66,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        176.66,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "23",
+      "new_mm": [
+        210.82,
+        124.46
+      ],
+      "alfa_mm": [
+        210.82,
+        124.46
+      ],
+      "carrier_mm": [
+        174.12,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        174.12,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "24",
+      "new_mm": [
+        213.36,
+        124.46
+      ],
+      "alfa_mm": [
+        213.36,
+        124.46
+      ],
+      "carrier_mm": [
+        171.58,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        171.57999999999998,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 2.842170943040401e-14,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "25",
+      "new_mm": [
+        215.9,
+        124.46
+      ],
+      "alfa_mm": [
+        215.9,
+        124.46
+      ],
+      "carrier_mm": [
+        169.04,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        169.04,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "26",
+      "new_mm": [
+        218.44,
+        124.46
+      ],
+      "alfa_mm": [
+        218.44,
+        124.46
+      ],
+      "carrier_mm": [
+        166.5,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        166.5,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "27",
+      "new_mm": [
+        220.98,
+        124.46
+      ],
+      "alfa_mm": [
+        220.98,
+        124.46
+      ],
+      "carrier_mm": [
+        163.96,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        163.96,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "28",
+      "new_mm": [
+        223.52,
+        124.46
+      ],
+      "alfa_mm": [
+        223.52,
+        124.46
+      ],
+      "carrier_mm": [
+        161.42,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        161.42,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "29",
+      "new_mm": [
+        226.06,
+        124.46
+      ],
+      "alfa_mm": [
+        226.06,
+        124.46
+      ],
+      "carrier_mm": [
+        158.88,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        158.88,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "30",
+      "new_mm": [
+        228.6,
+        124.46
+      ],
+      "alfa_mm": [
+        228.6,
+        124.46
+      ],
+      "carrier_mm": [
+        156.34,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        156.34,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "31",
+      "new_mm": [
+        231.14,
+        124.46
+      ],
+      "alfa_mm": [
+        231.14,
+        124.46
+      ],
+      "carrier_mm": [
+        153.8,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        153.8,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "32",
+      "new_mm": [
+        233.68,
+        124.46
+      ],
+      "alfa_mm": [
+        233.68,
+        124.46
+      ],
+      "carrier_mm": [
+        151.26,
+        77.29
+      ],
+      "mapped_to_carrier_mm": [
+        151.26,
+        77.29
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "33",
+      "new_mm": [
+        233.68,
+        101.6
+      ],
+      "alfa_mm": [
+        233.68,
+        101.6
+      ],
+      "carrier_mm": [
+        151.26,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        151.26,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "34",
+      "new_mm": [
+        231.14,
+        101.6
+      ],
+      "alfa_mm": [
+        231.14,
+        101.6
+      ],
+      "carrier_mm": [
+        153.8,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        153.8,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "35",
+      "new_mm": [
+        228.6,
+        101.6
+      ],
+      "alfa_mm": [
+        228.6,
+        101.6
+      ],
+      "carrier_mm": [
+        156.34,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        156.34,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "36",
+      "new_mm": [
+        226.06,
+        101.6
+      ],
+      "alfa_mm": [
+        226.06,
+        101.6
+      ],
+      "carrier_mm": [
+        158.88,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        158.88,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "37",
+      "new_mm": [
+        223.52,
+        101.6
+      ],
+      "alfa_mm": [
+        223.52,
+        101.6
+      ],
+      "carrier_mm": [
+        161.42,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        161.42,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "38",
+      "new_mm": [
+        220.98,
+        101.6
+      ],
+      "alfa_mm": [
+        220.98,
+        101.6
+      ],
+      "carrier_mm": [
+        163.96,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        163.96,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "39",
+      "new_mm": [
+        218.44,
+        101.6
+      ],
+      "alfa_mm": [
+        218.44,
+        101.6
+      ],
+      "carrier_mm": [
+        166.5,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        166.5,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "40",
+      "new_mm": [
+        215.9,
+        101.6
+      ],
+      "alfa_mm": [
+        215.9,
+        101.6
+      ],
+      "carrier_mm": [
+        169.04,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        169.04,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "41",
+      "new_mm": [
+        213.36,
+        101.6
+      ],
+      "alfa_mm": [
+        213.36,
+        101.6
+      ],
+      "carrier_mm": [
+        171.58,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        171.57999999999998,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 2.842170943040401e-14,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "42",
+      "new_mm": [
+        210.82,
+        101.6
+      ],
+      "alfa_mm": [
+        210.82,
+        101.6
+      ],
+      "carrier_mm": [
+        174.12,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        174.12,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "43",
+      "new_mm": [
+        208.28,
+        101.6
+      ],
+      "alfa_mm": [
+        208.28,
+        101.6
+      ],
+      "carrier_mm": [
+        176.66,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        176.66,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "44",
+      "new_mm": [
+        205.74,
+        101.6
+      ],
+      "alfa_mm": [
+        205.74,
+        101.6
+      ],
+      "carrier_mm": [
+        179.2,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        179.2,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "45",
+      "new_mm": [
+        203.2,
+        101.6
+      ],
+      "alfa_mm": [
+        203.2,
+        101.6
+      ],
+      "carrier_mm": [
+        181.74,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        181.74,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "46",
+      "new_mm": [
+        200.66,
+        101.6
+      ],
+      "alfa_mm": [
+        200.66,
+        101.6
+      ],
+      "carrier_mm": [
+        184.28,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        184.28,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "47",
+      "new_mm": [
+        198.12,
+        101.6
+      ],
+      "alfa_mm": [
+        198.12,
+        101.6
+      ],
+      "carrier_mm": [
+        186.82,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        186.82,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "48",
+      "new_mm": [
+        195.58,
+        101.6
+      ],
+      "alfa_mm": [
+        195.58,
+        101.6
+      ],
+      "carrier_mm": [
+        189.36,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        189.35999999999999,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 2.842170943040401e-14,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "49",
+      "new_mm": [
+        193.04,
+        101.6
+      ],
+      "alfa_mm": [
+        193.04,
+        101.6
+      ],
+      "carrier_mm": [
+        191.9,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        191.9,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "50",
+      "new_mm": [
+        190.5,
+        101.6
+      ],
+      "alfa_mm": [
+        190.5,
+        101.6
+      ],
+      "carrier_mm": [
+        194.44,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        194.44,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "51",
+      "new_mm": [
+        187.96,
+        101.6
+      ],
+      "alfa_mm": [
+        187.96,
+        101.6
+      ],
+      "carrier_mm": [
+        196.98,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        196.98,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "52",
+      "new_mm": [
+        185.42,
+        101.6
+      ],
+      "alfa_mm": [
+        185.42,
+        101.6
+      ],
+      "carrier_mm": [
+        199.52,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        199.52,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "53",
+      "new_mm": [
+        182.88,
+        101.6
+      ],
+      "alfa_mm": [
+        182.88,
+        101.6
+      ],
+      "carrier_mm": [
+        202.06,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        202.06,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "54",
+      "new_mm": [
+        180.34,
+        101.6
+      ],
+      "alfa_mm": [
+        180.34,
+        101.6
+      ],
+      "carrier_mm": [
+        204.6,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        204.6,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "55",
+      "new_mm": [
+        177.8,
+        101.6
+      ],
+      "alfa_mm": [
+        177.8,
+        101.6
+      ],
+      "carrier_mm": [
+        207.14,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        207.14,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "56",
+      "new_mm": [
+        175.26,
+        101.6
+      ],
+      "alfa_mm": [
+        175.26,
+        101.6
+      ],
+      "carrier_mm": [
+        209.68,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        209.68,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "57",
+      "new_mm": [
+        172.72,
+        101.6
+      ],
+      "alfa_mm": [
+        172.72,
+        101.6
+      ],
+      "carrier_mm": [
+        212.22,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        212.22,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "58",
+      "new_mm": [
+        170.18,
+        101.6
+      ],
+      "alfa_mm": [
+        170.18,
+        101.6
+      ],
+      "carrier_mm": [
+        214.76,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        214.76,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "59",
+      "new_mm": [
+        167.64,
+        101.6
+      ],
+      "alfa_mm": [
+        167.64,
+        101.6
+      ],
+      "carrier_mm": [
+        217.3,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        217.3,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "60",
+      "new_mm": [
+        165.1,
+        101.6
+      ],
+      "alfa_mm": [
+        165.1,
+        101.6
+      ],
+      "carrier_mm": [
+        219.84,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        219.84,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "61",
+      "new_mm": [
+        162.56,
+        101.6
+      ],
+      "alfa_mm": [
+        162.56,
+        101.6
+      ],
+      "carrier_mm": [
+        222.38,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        222.38,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "62",
+      "new_mm": [
+        160.02,
+        101.6
+      ],
+      "alfa_mm": [
+        160.02,
+        101.6
+      ],
+      "carrier_mm": [
+        224.92,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        224.92,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "63",
+      "new_mm": [
+        157.48,
+        101.6
+      ],
+      "alfa_mm": [
+        157.48,
+        101.6
+      ],
+      "carrier_mm": [
+        227.46,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        227.46,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J1",
+      "pin": "64",
+      "new_mm": [
+        154.94,
+        101.6
+      ],
+      "alfa_mm": [
+        154.94,
+        101.6
+      ],
+      "carrier_mm": [
+        230.0,
+        100.15
+      ],
+      "mapped_to_carrier_mm": [
+        230.0,
+        100.15
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "1",
+      "new_mm": [
+        227.33,
+        96.52
+      ],
+      "alfa_mm": [
+        227.33,
+        96.52
+      ],
+      "carrier_mm": [
+        157.61,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        157.60999999999999,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 2.842170943040401e-14,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "2",
+      "new_mm": [
+        227.33,
+        93.98
+      ],
+      "alfa_mm": [
+        227.33,
+        93.98
+      ],
+      "carrier_mm": [
+        157.61,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        157.60999999999999,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 2.842170943040401e-14,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "3",
+      "new_mm": [
+        224.79,
+        96.52
+      ],
+      "alfa_mm": [
+        224.79,
+        96.52
+      ],
+      "carrier_mm": [
+        160.15,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        160.15,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "4",
+      "new_mm": [
+        224.79,
+        93.98
+      ],
+      "alfa_mm": [
+        224.79,
+        93.98
+      ],
+      "carrier_mm": [
+        160.15,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        160.15,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "5",
+      "new_mm": [
+        222.25,
+        96.52
+      ],
+      "alfa_mm": [
+        222.25,
+        96.52
+      ],
+      "carrier_mm": [
+        162.69,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        162.69,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "6",
+      "new_mm": [
+        222.25,
+        93.98
+      ],
+      "alfa_mm": [
+        222.25,
+        93.98
+      ],
+      "carrier_mm": [
+        162.69,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        162.69,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "7",
+      "new_mm": [
+        219.71,
+        96.52
+      ],
+      "alfa_mm": [
+        219.71,
+        96.52
+      ],
+      "carrier_mm": [
+        165.23,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        165.23,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "8",
+      "new_mm": [
+        219.71,
+        93.98
+      ],
+      "alfa_mm": [
+        219.71,
+        93.98
+      ],
+      "carrier_mm": [
+        165.23,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        165.23,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "9",
+      "new_mm": [
+        217.17,
+        96.52
+      ],
+      "alfa_mm": [
+        217.17,
+        96.52
+      ],
+      "carrier_mm": [
+        167.77,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        167.77,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "10",
+      "new_mm": [
+        217.17,
+        93.98
+      ],
+      "alfa_mm": [
+        217.17,
+        93.98
+      ],
+      "carrier_mm": [
+        167.77,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        167.77,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "11",
+      "new_mm": [
+        214.63,
+        96.52
+      ],
+      "alfa_mm": [
+        214.63,
+        96.52
+      ],
+      "carrier_mm": [
+        170.31,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        170.31,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "12",
+      "new_mm": [
+        214.63,
+        93.98
+      ],
+      "alfa_mm": [
+        214.63,
+        93.98
+      ],
+      "carrier_mm": [
+        170.31,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        170.31,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "13",
+      "new_mm": [
+        212.09,
+        96.52
+      ],
+      "alfa_mm": [
+        212.09,
+        96.52
+      ],
+      "carrier_mm": [
+        172.85,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        172.85,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "14",
+      "new_mm": [
+        212.09,
+        93.98
+      ],
+      "alfa_mm": [
+        212.09,
+        93.98
+      ],
+      "carrier_mm": [
+        172.85,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        172.85,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "15",
+      "new_mm": [
+        209.55,
+        96.52
+      ],
+      "alfa_mm": [
+        209.55,
+        96.52
+      ],
+      "carrier_mm": [
+        175.39,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        175.39,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "16",
+      "new_mm": [
+        209.55,
+        93.98
+      ],
+      "alfa_mm": [
+        209.55,
+        93.98
+      ],
+      "carrier_mm": [
+        175.39,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        175.39,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "17",
+      "new_mm": [
+        207.01,
+        96.52
+      ],
+      "alfa_mm": [
+        207.01,
+        96.52
+      ],
+      "carrier_mm": [
+        177.93,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        177.93,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "18",
+      "new_mm": [
+        207.01,
+        93.98
+      ],
+      "alfa_mm": [
+        207.01,
+        93.98
+      ],
+      "carrier_mm": [
+        177.93,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        177.93,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "19",
+      "new_mm": [
+        204.47,
+        96.52
+      ],
+      "alfa_mm": [
+        204.47,
+        96.52
+      ],
+      "carrier_mm": [
+        180.47,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        180.47,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "20",
+      "new_mm": [
+        204.47,
+        93.98
+      ],
+      "alfa_mm": [
+        204.47,
+        93.98
+      ],
+      "carrier_mm": [
+        180.47,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        180.47,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "21",
+      "new_mm": [
+        201.93,
+        96.52
+      ],
+      "alfa_mm": [
+        201.93,
+        96.52
+      ],
+      "carrier_mm": [
+        183.01,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        183.01,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "22",
+      "new_mm": [
+        201.93,
+        93.98
+      ],
+      "alfa_mm": [
+        201.93,
+        93.98
+      ],
+      "carrier_mm": [
+        183.01,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        183.01,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "23",
+      "new_mm": [
+        199.39,
+        96.52
+      ],
+      "alfa_mm": [
+        199.39,
+        96.52
+      ],
+      "carrier_mm": [
+        185.55,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        185.55,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "24",
+      "new_mm": [
+        199.39,
+        93.98
+      ],
+      "alfa_mm": [
+        199.39,
+        93.98
+      ],
+      "carrier_mm": [
+        185.55,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        185.55,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "25",
+      "new_mm": [
+        196.85,
+        96.52
+      ],
+      "alfa_mm": [
+        196.85,
+        96.52
+      ],
+      "carrier_mm": [
+        188.09,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        188.09,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "26",
+      "new_mm": [
+        196.85,
+        93.98
+      ],
+      "alfa_mm": [
+        196.85,
+        93.98
+      ],
+      "carrier_mm": [
+        188.09,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        188.09,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "27",
+      "new_mm": [
+        194.31,
+        96.52
+      ],
+      "alfa_mm": [
+        194.31,
+        96.52
+      ],
+      "carrier_mm": [
+        190.63,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        190.63,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "28",
+      "new_mm": [
+        194.31,
+        93.98
+      ],
+      "alfa_mm": [
+        194.31,
+        93.98
+      ],
+      "carrier_mm": [
+        190.63,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        190.63,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "29",
+      "new_mm": [
+        191.77,
+        96.52
+      ],
+      "alfa_mm": [
+        191.77,
+        96.52
+      ],
+      "carrier_mm": [
+        193.17,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        193.17,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "30",
+      "new_mm": [
+        191.77,
+        93.98
+      ],
+      "alfa_mm": [
+        191.77,
+        93.98
+      ],
+      "carrier_mm": [
+        193.17,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        193.17,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "31",
+      "new_mm": [
+        189.23,
+        96.52
+      ],
+      "alfa_mm": [
+        189.23,
+        96.52
+      ],
+      "carrier_mm": [
+        195.71,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        195.71,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "32",
+      "new_mm": [
+        189.23,
+        93.98
+      ],
+      "alfa_mm": [
+        189.23,
+        93.98
+      ],
+      "carrier_mm": [
+        195.71,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        195.71,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "33",
+      "new_mm": [
+        186.69,
+        96.52
+      ],
+      "alfa_mm": [
+        186.69,
+        96.52
+      ],
+      "carrier_mm": [
+        198.25,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        198.25,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "34",
+      "new_mm": [
+        186.69,
+        93.98
+      ],
+      "alfa_mm": [
+        186.69,
+        93.98
+      ],
+      "carrier_mm": [
+        198.25,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        198.25,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "35",
+      "new_mm": [
+        184.15,
+        96.52
+      ],
+      "alfa_mm": [
+        184.15,
+        96.52
+      ],
+      "carrier_mm": [
+        200.79,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        200.79,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "36",
+      "new_mm": [
+        184.15,
+        93.98
+      ],
+      "alfa_mm": [
+        184.15,
+        93.98
+      ],
+      "carrier_mm": [
+        200.79,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        200.79,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "37",
+      "new_mm": [
+        181.61,
+        96.52
+      ],
+      "alfa_mm": [
+        181.61,
+        96.52
+      ],
+      "carrier_mm": [
+        203.33,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        203.32999999999998,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 2.842170943040401e-14,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "38",
+      "new_mm": [
+        181.61,
+        93.98
+      ],
+      "alfa_mm": [
+        181.61,
+        93.98
+      ],
+      "carrier_mm": [
+        203.33,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        203.32999999999998,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 2.842170943040401e-14,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "39",
+      "new_mm": [
+        179.07,
+        96.52
+      ],
+      "alfa_mm": [
+        179.07,
+        96.52
+      ],
+      "carrier_mm": [
+        205.87,
+        105.23
+      ],
+      "mapped_to_carrier_mm": [
+        205.87,
+        105.23
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    },
+    {
+      "connector": "J2",
+      "pin": "40",
+      "new_mm": [
+        179.07,
+        93.98
+      ],
+      "alfa_mm": [
+        179.07,
+        93.98
+      ],
+      "carrier_mm": [
+        205.87,
+        107.77
+      ],
+      "mapped_to_carrier_mm": [
+        205.87,
+        107.77
+      ],
+      "error_alfa_mm": 0.0,
+      "error_carrier_mm": 0.0,
+      "pass": true
+    }
+  ],
+  "pass": true
+}
